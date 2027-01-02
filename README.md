@@ -52,7 +52,7 @@ watermark.js          워터마크 화면 동작 (캔버스 텍스트 렌더링,
 favicon.js            파비콘 화면 동작 (512px 마스터 → 크기별 PNG, 멀티 프레임 ICO 조립, ZIP·HTML 코드·복사)
 vendor/               heic2any.min.js(1,351,840 bytes)와 MIT·LGPL-3.0 라이선스 고지·README — sw.js 프리캐시 제외
 favicon.svg
-sw.js / pwa.js    오프라인 캐시 서비스 워커(v18, 네트워크 우선 · 대형 디코더 제외)·등록 스크립트 (앱 설치는 모두닷 통합 앱)
+sw.js / pwa.js    오프라인 캐시 서비스 워커(v19, 네트워크 우선 · 대형 디코더 제외)·등록 스크립트 (앱 설치는 모두닷 통합 앱)
 icon-192.png · icon-512.png · icon-maskable-*.png · apple-touch-icon.png    홈 화면 앱 아이콘
 CNAME robots.txt sitemap.xml ads.txt _config.yml   (Jekyll exclude: tests·README.md·*.py·vendor/README.txt 배포 제외)
 tests/

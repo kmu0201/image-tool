@@ -414,8 +414,8 @@ def main():
         nsrcs = re.findall(r'<script[^>]+src="([^"]+)"', txt)
         nallowed = [x for x in nsrcs if x.startswith("https://pagead2.googlesyndication.com/") or x.startswith("./")]
         check(nsrcs == nallowed, f"{slug}: 외부 스크립트는 AdSense뿐 ({nsrcs})")
-        check(f"./core.js?v=18" in txt and f"./{info['js']}?v=18" in txt and "./pwa.js?v=18" in txt, f"{slug}: core.js·{info['js']}·pwa.js v18 로드")
-        check('href="./styles.css?v=18"' in txt, f"{slug}: styles.css?v=18")
+        check(f"./core.js?v=19" in txt and f"./{info['js']}?v=19" in txt and "./pwa.js?v=19" in txt, f"{slug}: core.js·{info['js']}·pwa.js v19 로드")
+        check('href="./styles.css?v=19"' in txt, f"{slug}: styles.css?v=19")
         check(not re.search(r'<link[^>]+rel="stylesheet"[^>]+href="https?://', txt), f"{slug}: 외부 CSS/CDN 링크 없음")
         for el_id in info["ids"]:
             check(f'id="{el_id}"' in txt, f"{slug}: #{el_id} 컨트롤 존재")
@@ -482,7 +482,7 @@ def main():
     for pname in content_pages + policy_pages:
         txt = (ROOT / pname).read_text(encoding="utf-8")
         check("© 2027 모두닷." in txt and "© 2026" not in txt, f"{pname}: © 2027 표기")
-        check("?v=15" not in txt and "?v=18" in txt, f"{pname}: ?v=18 캐시 버스팅")
+        check("?v=15" not in txt and "?v=19" in txt, f"{pname}: ?v=19 캐시 버스팅")
         check(f'href="./crop.html"' in txt and f'href="./watermark.html"' in txt and f'href="./favicon.html"' in txt, f"{pname}: 푸터에 새 도구 3종 링크")
         check('id="nav-more-pages"' in txt and f'href="./crop.html"' in txt.split('id="nav-more-pages"')[1].split("</div>")[0], f"{pname}: 모바일 메뉴 주요 페이지에 새 도구")
     css_ad = (ROOT / "styles.css").read_text(encoding="utf-8")
@@ -509,7 +509,7 @@ def main():
     for slug, tool in [("crop.html", "crop"), ("watermark.html", "watermark"), ("favicon.html", "favicon")]:
         body = (ROOT / slug).read_text(encoding="utf-8")
         check('data-share-tool="%s"' % tool in body and "</svg> 공유</button>" in body, "%s: 공유 버튼(data-share-tool=%s)" % (slug, tool))
-        check('<script src="./share.js?v=18" defer></script>' in body, "%s: share.js?v=18 로드" % slug)
+        check('<script src="./share.js?v=19" defer></script>' in body, "%s: share.js?v=19 로드" % slug)
     check("data-crop-saved" in share_js and "data-wm-saved" in share_js and "data-fav-ready" in share_js, "share.js: 결과 준비 상태(데이터셋) 감지")
     css_share = (ROOT / "styles.css").read_text(encoding="utf-8")
     check(".share-toast {" in css_share and ".share-btn[hidden]" in css_share and ".share-row" in css_share, "CSS: 공유 버튼·토스트 스타일")
@@ -525,15 +525,15 @@ def main():
     check(not (ROOT / "manifest.json").exists(), "PWA: 개별 manifest.json 없음")
     check(all((ROOT / f).is_file() for f in ["icon-192.png", "icon-512.png", "icon-maskable-192.png", "icon-maskable-512.png", "apple-touch-icon.png"]), "PWA: 아이콘·파비콘 파일 유지")
     sw_js = (ROOT / "sw.js").read_text(encoding="utf-8") if (ROOT / "sw.js").is_file() else ""
-    check("const VERSION = 'v18';" in sw_js, "PWA sw.js: VERSION v18")
-    check("'./share.js?v=18'" in sw_js, "PWA sw.js: CORE에 share.js?v=18 포함")
+    check("const VERSION = 'v19';" in sw_js, "PWA sw.js: VERSION v19")
+    check("'./share.js?v=19'" in sw_js, "PWA sw.js: CORE에 share.js?v=19 포함")
     pwa_core = re.findall(r"'\./[^']*'", sw_js.split("const CORE = [")[1].split("];")[0]) if "const CORE = [" in sw_js else []
     check(len(pwa_core) >= 10 and all(c == "'./'" or (ROOT / c.strip("'").lstrip("./").split("?")[0]).exists() for c in pwa_core),
           f"PWA sw.js: 프리캐시 CORE {len(pwa_core)}개 모두 로컬 파일 존재")
     check("'./guide-exif.html'" in pwa_core, "PWA sw.js: 프리캐시 CORE에 guide-exif.html 포함")
-    for precache in ["'./id-photo.html'", "'./heic.html'", "'./id-photo.js?v=18'", "'./heic.js?v=18'",
+    for precache in ["'./id-photo.html'", "'./heic.html'", "'./id-photo.js?v=19'", "'./heic.js?v=19'",
                      "'./crop.html'", "'./watermark.html'", "'./favicon.html'",
-                     "'./crop.js?v=18'", "'./watermark.js?v=18'", "'./favicon.js?v=18'"]:
+                     "'./crop.js?v=19'", "'./watermark.js?v=19'", "'./favicon.js?v=19'"]:
         check(precache in pwa_core, f"PWA sw.js: 프리캐시 CORE에 {precache.strip(chr(39))} 포함")
     check(all("heic2any" not in c and "vendor" not in c for c in pwa_core), "PWA sw.js: 대형 HEIC 디코더(vendor/heic2any.min.js) 프리캐시 제외")
     check("./manifest.json" not in sw_js and "manifest.json" not in sw_js.split("const CORE = [")[1].split("];")[0],
@@ -551,8 +551,8 @@ def main():
                    or 'pwa-install-bar' in body),
               f"PWA {pname}: 개별 manifest·설치 바 없음")
         check('<link rel="apple-touch-icon" href="./apple-touch-icon.png">' in body
-              and '<script src="./pwa.js?v=18" defer></script>' in body,
-              f"PWA {pname}: apple 아이콘·pwa.js?v=18 연결 유지")
+              and '<script src="./pwa.js?v=19" defer></script>' in body,
+              f"PWA {pname}: apple 아이콘·pwa.js?v=19 연결 유지")
         check('class="pwa-install-btn" href="https://modudot.com/install"' in body and 'pwaInstallTip' not in body and 'pwaInstallBtn' not in body,
               f"PWA {pname}: 헤더 [↓ 설치] https://modudot.com/install 고정 링크")
 

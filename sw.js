@@ -9,7 +9,7 @@
  *  - 다른 도메인(AdSense 등) 요청은 가로채지 않고 그대로 네트워크로 보냅니다.
  *  - 캐시 이름에 버전을 붙여, 새 워커가 설치되면 옛 캐시는 지웁니다.
  */
-const VERSION = 'v18';
+const VERSION = 'v19';
 const CACHE = 'modudot-imagetool-' + VERSION;
 
 const CORE = [
@@ -25,17 +25,17 @@ const CORE = [
   './about.html',
   './privacy.html',
   './terms.html',
-  './styles.css?v=18',
-  './core.js?v=18',
-  './app.js?v=18',
-  './crop.js?v=18',
-  './watermark.js?v=18',
-  './mask.js?v=18',
-  './id-photo.js?v=18',
-  './heic.js?v=18',
-  './favicon.js?v=18',
-  './share.js?v=18',
-  './pwa.js?v=18',
+  './styles.css?v=19',
+  './core.js?v=19',
+  './app.js?v=19',
+  './crop.js?v=19',
+  './watermark.js?v=19',
+  './mask.js?v=19',
+  './id-photo.js?v=19',
+  './heic.js?v=19',
+  './favicon.js?v=19',
+  './share.js?v=19',
+  './pwa.js?v=19',
   './favicon.svg',
   './icon-192.png',
   './icon-512.png',
