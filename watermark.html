@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>이미지 워터마크 넣기 — 한글·영문 텍스트, 투명도·회전·바둑판 패턴 (서버 전송 없음) | 모두닷</title>
+<meta name="description" content="사진을 서버로 보내지 않고 브라우저 안에서만 한글·영문 텍스트 워터마크를 넣습니다. 글자 크기·투명도·색상·회전각·위치 9곳과 바둑판 반복 패턴을 조절하고 PNG·JPG·WebP로 저장하며, EXIF·GPS 위치정보도 함께 지워집니다.">
+<meta name="keywords" content="사진 워터마크, 이미지 워터마크, 워터마크 넣기, 한글 워터마크, 텍스트 워터마크, 블로그 사진 워터마크, 저작권 표시, 무단 전재 금지, 사진 도용 방지, 바둑판 워터마크, 타일 워터마크, 상품 사진 워터마크, 무료 워터마크">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://imagetool.modudot.com/watermark.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="이미지 워터마크 넣기 — 한글·영문 텍스트, 투명도·회전·바둑판 패턴 (서버 전송 없음) | 모두닷">
+<meta property="og:description" content="사진을 서버로 보내지 않고 브라우저 안에서만 한글·영문 텍스트 워터마크를 넣습니다. 글자 크기·투명도·색상·회전각·위치 9곳과 바둑판 반복 패턴을 조절하고 PNG·JPG·WebP로 저장하며, EXIF·GPS 위치정보도 함께 지워집니다.">
+<meta property="og:url" content="https://imagetool.modudot.com/watermark.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="이미지 워터마크 넣기 — 한글·영문 텍스트, 투명도·회전·바둑판 패턴 (서버 전송 없음) | 모두닷">
+<meta name="twitter:description" content="사진을 서버로 보내지 않고 브라우저 안에서만 한글·영문 텍스트 워터마크를 넣습니다. 글자 크기·투명도·색상·회전각·위치 9곳과 바둑판 반복 패턴을 조절하고 PNG·JPG·WebP로 저장하며, EXIF·GPS 위치정보도 함께 지워집니다.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=18">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://imagetool.modudot.com/watermark.html#app",
+      "name": "이미지 워터마크 넣기 — 한글·영문 텍스트 · 투명도 · 회전 · 바둑판 패턴",
+      "url": "https://imagetool.modudot.com/watermark.html",
+      "description": "브라우저 안에서만 사진에 한글·영문 텍스트 워터마크를 넣고 글자 크기·투명도·색상·회전·위치 9곳과 바둑판 반복 패턴을 조절해 PNG·JPG·WebP로 저장하며 EXIF·GPS까지 제거하는 무료 도구",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "browserRequirements": "JavaScript, HTML Canvas",
+      "isAccessibleForFree": true,
+      "dateModified": "2027-01-02",
+      "publisher": {
+        "@id": "https://modudot.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [
+        "한글·영문 텍스트 워터마크 (최대 60자)",
+        "글자 크기 · 투명도(5~100%) · 색상 · 회전(-90~90°)",
+        "위치 9곳 (좌상단~우하단) · 바둑판 반복 패턴",
+        "가독성 그림자 자동 색상",
+        "PNG · JPG · WebP 저장과 화질 조절, EXIF·GPS 자동 제거"
+      ],
+      "isPartOf": {
+        "@id": "https://modudot.com/#website"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://imagetool.modudot.com/#website",
+      "url": "https://imagetool.modudot.com/",
+      "name": "모두닷 이미지 툴",
+      "inLanguage": "ko-KR",
+      "publisher": {
+        "@id": "https://modudot.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://imagetool.modudot.com/watermark.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "모두닷 이미지 툴",
+          "item": "https://imagetool.modudot.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "이미지 워터마크",
+          "item": "https://imagetool.modudot.com/watermark.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://imagetool.modudot.com/watermark.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "사진이 서버로 전송되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 이 도구는 HTML Canvas와 JavaScript만으로 이용자의 브라우저 안에서 동작합니다. 사진을 열고, 문구를 그리고, 저장하는 모든 과정이 기기 안에서만 이뤄지며 사진이나 파일 내용이 서버로 전송되거나 저장되지 않습니다. 페이지에 표시되는 광고(Google AdSense)만 별도의 외부 스크립트를 사용합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "한글로도 워터마크를 넣을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 한글·영문·숫자·기호를 모두 쓸 수 있습니다. 글꼴은 기기에 설치된 Pretendard, Apple SD Gothic Neo, 맑은 고딕, Noto Sans KR 중 사용 가능한 글꼴을 순서대로 쓰므로 기기마다 글자 모양이 조금 다를 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 이미지 형식과 크기를 지원하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPG(JPEG), PNG, WebP 이미지를 한 장씩 최대 50MB까지 지원합니다. 저장 포맷은 원본 유지, PNG, JPG, WebP 중 고를 수 있습니다. HEIC 사진은 먼저 HEIC 변환기에서 JPG로 바꿔 주세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "투명도는 몇 %가 좋나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사진을 가리지 않으면서 출처를 남기려면 30~50%, 무단 사용을 막는 것이 목적이면 50~70%를 권장합니다. 5%처럼 너무 낮으면 모니터나 휴대폰에 따라 문구가 거의 보이지 않을 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "워터마크가 사진 밖으로 잘리지 않나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 회전 각도와 관계없이 회전된 문구의 외곽 상자 전체가 사진 테두리 안에 들어오도록 배치합니다. 위치 9곳과 회전 -90~90°를 조합해도 문구가 잘리지 않습니다. 다만 바둑판 반복 모드에서는 격자가 사진 가장자리 밖까지 이어지므로 가장자리의 문구는 일부만 보일 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "바둑판 반복 패턴은 어떻게 쓰나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "바둑판 반복(타일 패턴)을 켜면 같은 문구가 사진 전체에 행마다 엇갈린 격자로 반복됩니다. 일부를 잘라내도 문구가 남아 도용 방지에 유리합니다. 반복 모드에서는 위치 선택이 잠기고 글자 크기·투명도·색상·회전이 모든 반복 문구에 똑같이 적용됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "저장할 때 화질과 EXIF는 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "저장할 때 캔버스에 다시 그려 인코딩하므로 EXIF·GPS 위치정보·XMP·IPTC가 제거되고, 결과 파일을 다시 검사해 메타데이터가 없는지 확인합니다. JPG·WebP는 화질 슬라이더(기본 92%)가 적용되고 PNG는 무손실로 저장됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "워터마크를 나중에 지울 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "저장한 결과 파일은 문구가 픽셀에 합쳐진 한 장의 이미지라 워터마크만 따로 끄거나 지울 수 없습니다. 원본 파일은 수정하지 않으니 문구를 바꾸고 싶으면 원본을 다시 열어 새로 저장하세요. 반대로 내 사진에 넣은 워터마크를 남이 완벽히 지우기는 어렵지만, 문구가 없는 부분만 잘라내면 일부가 사라질 수 있다는 점은 알아 두세요."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/" aria-current="page">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-exif.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">이미지 편집기 홈</a>
+            <a href="./crop.html">이미지 자르기·회전</a>
+            <a href="./watermark.html">이미지 워터마크</a>
+            <a href="./mask.html">개인정보 마스킹</a>
+            <a href="./id-photo.html">증명사진 규격</a>
+            <a href="./heic.html">HEIC 변환</a>
+            <a href="./favicon.html">파비콘 생성기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-exif.html">사진 GPS 위치정보 지우기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">모두닷 이미지 툴 · 워터마크</span>
+    <div class="trust-badge" role="note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 100% 기기 내부 처리 · 서버 전송 없음</div>
+    <h1>이미지 워터마크</h1>
+    <p class="lead">한글·영문 문구로 사진에 워터마크를 넣습니다. 크기·투명도·색상·회전·위치와 바둑판 반복 패턴을 조절하고, 저장할 때 EXIF·GPS 위치정보까지 지웁니다. 모든 처리는 이 브라우저 안에서만 이뤄집니다.</p>
+  </div>
+</section>
+
+<main id="main">
+  <nav class="wrap crosslink-wrap" aria-label="다른 이미지 도구">
+    <div class="crosslink-grid">
+      <a class="crosslink-banner" href="./index.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M5 20h14"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">이미지 압축·포맷 변환·EXIF 제거</strong><strong class="crosslink-short">압축·변환</strong><span class="crosslink-desc"> 용량을 줄이고 JPG·PNG·WebP로 바꾸며 위치정보까지 제거</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./crop.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v13a2 2 0 0 0 2 2h13"/><path d="M3 6h13a2 2 0 0 1 2 2v13"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">이미지 자르기·회전·반전</strong><strong class="crosslink-short">자르기</strong><span class="crosslink-desc"> 비율 프리셋으로 자르고 90° 회전 · 좌우/상하 반전</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./mask.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.8" cy="13" r="3"/><circle cx="17.2" cy="13" r="3"/><path d="M9.8 12.5c1.3-.9 3.1-.9 4.4 0"/><path d="M3.8 12 5 8.5M20.2 12 19 8.5"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">개인정보 마스킹·모자이크기</strong><strong class="crosslink-short">마스킹</strong><span class="crosslink-desc"> 신분증·계약서·번호판을 드래그로 가리고 EXIF까지 제거</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./id-photo.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 16c.6-1.3 1.6-2 3-2s2.4.7 3 2"/><path d="M13.5 10h4.5M13.5 13.5h4.5"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">증명사진 규격 · 4×6 인화 시트</strong><strong class="crosslink-short">증명사진</strong><span class="crosslink-desc"> 여권·반명함·운전면허 크기로 맞추고 한 장에 모아 인쇄</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./heic.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17.5h2"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">아이폰 HEIC → JPG·PNG·WebP</strong><strong class="crosslink-short">HEIC 변환</strong><span class="crosslink-desc"> 브라우저 안에서 일괄 변환하고 바로 저장</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./favicon.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">파비콘 생성기 — 16~512px + ICO</strong><strong class="crosslink-short">파비콘</strong><span class="crosslink-desc"> 16·32·48·180·192·512px PNG와 favicon.ico, HTML 코드까지</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </nav>
+  <div class="wrap"><div class="ad-slot" data-ad-slot="watermark-top" aria-hidden="true"></div></div>
+  <section class="section tool-section" id="tool" aria-labelledby="tool-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="tool-title">이미지 워터마크 넣기</h2>
+          <p>사진을 열고 문구·크기·투명도·색상·회전·위치를 정하면 미리보기에 바로 반영됩니다.</p>
+        </div>
+        <span class="local-chip">서버 전송 없음 · 오프라인 처리</span>
+      </div>
+
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="이미지 파일 열기 — 클릭하거나 파일을 끌어다 놓으세요">
+        <div class="dropzone-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M12 9v7"/></svg></div>
+        <strong>워터마크를 넣을 사진을 여기로 끌어다 놓거나 클릭해서 선택하세요</strong>
+        <span>JPG · PNG · WebP · 한 번에 1장 · 최대 50MB · 서버 전송 없음</span>
+        <button type="button" class="btn primary" id="pick-btn">사진 선택</button>
+        <span class="dropzone-note">사진은 기기 밖으로 나가지 않습니다. 아이폰 HEIC 사진은 <a href="./heic.html">HEIC 변환기</a>에서 JPG로 바꿔 주세요.</span>
+        <input type="file" id="wm-file-input" accept=".jpg,.jpeg,.jfif,.png,.webp,image/jpeg,image/png,image/webp" hidden>
+      </div>
+
+      <div id="alert" class="alert" role="alert" hidden></div>
+      <div id="webp-warning" class="alert warn" role="status" hidden>
+        이 브라우저는 WebP 인코딩을 지원하지 않아 WebP 대신 PNG 또는 JPG로 자동 저장합니다.
+      </div>
+
+      <div id="wm-workspace" class="workspace wm-workspace" hidden>
+        <section class="panel wm-editor" aria-labelledby="editor-title">
+          <div class="editor-head">
+            <div>
+              <h2 id="editor-title">워터마크 설정</h2>
+              <p class="editor-file" id="wm-file-name">—</p>
+            </div>
+            <div class="editor-actions">
+              <button type="button" class="btn tiny" id="wm-change-image-btn"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m4.5 17 4.5-4.5 3.5 3.5 2.5-2.5 4.5 4.5"/></svg> 다른 사진</button>
+            </div>
+          </div>
+
+          <div class="badges wm-badges" id="wm-badges"></div>
+
+          <div class="wm-controls">
+            <div class="field-group">
+              <label for="wm-text">워터마크 문구 (한글·영문)</label>
+              <input type="text" class="wm-text-input" id="wm-text" maxlength="60" autocomplete="off" spellcheck="false" placeholder="예: © 2027 모두닷 · 무단 전재 금지">
+              <p class="field-hint">최대 60자. 상호·저작권자·연락처를 넣으면 출처 표시에 도움이 됩니다.</p>
+            </div>
+
+            <div class="field-group">
+              <div class="field-top">
+                <label for="wm-size">글자 크기</label>
+                <output id="wm-size-value" for="wm-size">8%</output>
+              </div>
+              <input type="range" id="wm-size" min="2" max="24" step="1" value="8">
+              <p class="field-hint">사진 너비에 대한 비율입니다. 괄호 안에 현재 사진 기준 픽셀 크기가 표시됩니다.</p>
+            </div>
+
+            <div class="field-group">
+              <div class="field-top">
+                <label for="wm-opacity">투명도</label>
+                <output id="wm-opacity-value" for="wm-opacity">45%</output>
+              </div>
+              <input type="range" id="wm-opacity" min="5" max="100" step="1" value="45">
+              <p class="field-hint">30~50%는 사진을 살리며 출처 표시, 50~70%는 도용 방지에 적합합니다.</p>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label" id="wm-color-label">색상</span>
+              <div class="wm-swatches" role="group" aria-labelledby="wm-color-label">
+                <button type="button" class="swatch swatch-white wm-swatch is-active" data-color="#ffffff" aria-pressed="true">흰색</button>
+                <button type="button" class="swatch swatch-black wm-swatch" data-color="#000000" aria-pressed="false">검정</button>
+                <button type="button" class="swatch swatch-gray wm-swatch" data-color="#808080" aria-pressed="false">회색</button>
+                <input type="color" id="wm-color" value="#ffffff" aria-label="워터마크 색상 직접 선택">
+                <span class="color-hex" id="wm-hex">#ffffff (흰색)</span>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="field-top">
+                <label for="wm-rotate">회전</label>
+                <output id="wm-rotate-value" for="wm-rotate">0°</output>
+              </div>
+              <input type="range" id="wm-rotate" min="-90" max="90" step="1" value="0">
+              <p class="field-hint">-30°~-45°로 두면 흔히 보는 대각선 워터마크가 됩니다.</p>
+            </div>
+
+            <div class="field-group">
+              <label for="wm-position">위치</label>
+              <select id="wm-position">
+                <option value="top-left">좌상단</option>
+                <option value="top-center">상단 중앙</option>
+                <option value="top-right">우상단</option>
+                <option value="middle-left">좌측 중앙</option>
+                <option value="center">가운데</option>
+                <option value="middle-right">우측 중앙</option>
+                <option value="bottom-left">좌하단</option>
+                <option value="bottom-center">하단 중앙</option>
+                <option value="bottom-right" selected>우하단 (기본)</option>
+              </select>
+              <label class="check-row" for="wm-tile" style="margin-top:10px"><input type="checkbox" id="wm-tile"> 바둑판 반복 (타일 패턴)</label>
+              <p class="field-hint">바둑판 반복을 켜면 사진 전체에 문구가 격자로 반복되고 위치 선택은 잠깁니다.</p>
+              <label class="check-row" for="wm-shadow" style="margin-top:8px"><input type="checkbox" id="wm-shadow" checked> 가독성 그림자 (밝은 글자엔 검정, 어두운 글자엔 밝게)</label>
+            </div>
+          </div>
+
+          <div class="wm-stage-wrap">
+            <div class="wm-stage" id="wm-stage">
+              <canvas id="wm-canvas" class="wm-canvas" width="1" height="1" aria-label="워터마크 미리보기"></canvas>
+            </div>
+          </div>
+          <p class="stage-hint" id="wm-preview-hint" hidden>워터마크 문구를 입력하면 미리보기에 바로 표시됩니다.</p>
+        </section>
+
+        <aside class="panel settings-panel wm-settings" aria-labelledby="save-title">
+          <h2 id="save-title">저장 설정</h2>
+
+          <div class="field-group">
+            <label for="wm-format">저장 포맷</label>
+            <select id="wm-format">
+              <option value="original" selected>원본 유지 (JPG·PNG·WebP)</option>
+              <option value="jpg">JPG</option>
+              <option value="png">PNG</option>
+              <option value="webp">WebP</option>
+            </select>
+            <p class="field-hint">원본 형식 그대로 저장하거나 다른 포맷으로 바꿀 수 있습니다.</p>
+          </div>
+
+          <div class="field-group" id="wm-quality-group">
+            <div class="field-top">
+              <label for="wm-quality">화질</label>
+              <output id="wm-quality-value" for="wm-quality">92%</output>
+            </div>
+            <input type="range" id="wm-quality" min="10" max="100" step="1" value="92">
+            <p class="field-hint" id="wm-quality-hint">JPG · WebP에 적용됩니다.</p>
+          </div>
+
+          <div class="result-box">
+            <p class="field-label">워터마크 결과 미리보기</p>
+            <div class="wm-result-preview"><canvas id="wm-result-canvas" width="1" height="1" aria-label="워터마크 결과 미리보기"></canvas></div>
+            <p class="result-stats" id="wm-result-stats">아직 저장하지 않았습니다.</p>
+            <div class="verify-line is-pending" id="wm-result-verify">저장 버튼을 누르면 워터마크를 넣은 결과를 만들고 메타데이터를 재검증합니다.</div>
+            <p class="file-note" id="wm-result-note" hidden></p>
+            <div class="share-row">
+              <button type="button" class="btn ghost tiny share-btn" data-share-tool="watermark" hidden><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"/></svg> 공유</button>
+            </div>
+          </div>
+
+          <button type="button" class="btn primary save-btn" id="wm-download-btn" disabled>⬇ 워터마크 넣은 이미지 저장</button>
+          <p class="field-hint save-note">저장할 때 Canvas로 다시 그려 <strong>EXIF · GPS 위치정보 · XMP · IPTC를 자동으로 제거</strong>하고, 저장 결과를 다시 검사합니다.</p>
+
+          <p class="local-note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 모든 처리는 이 브라우저 안에서만 실행됩니다. 사진은 서버로 전송되거나 저장되지 않습니다.</p>
+
+          <a class="crosslink-banner inline-link" href="./crop.html"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v13a2 2 0 0 0 2 2h13"/><path d="M3 6h13a2 2 0 0 1 2 2v13"/></svg> 워터마크 위치를 맞추기 전에 이미지 자르기·회전 →</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <div class="wrap"><div class="ad-slot" data-ad-slot="watermark-after-result" aria-hidden="true"></div></div>
+  <section class="section content-section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guide-title">사용 가이드</h2>
+        <p>사진에 출처와 소유자 표시를 깔끔하게 넣는 방법</p>
+      </div>
+      <p class="guide-intro">사진을 거래처·고객·블로그·중고 거래에 올리기 전에 소유자나 출처를 나타내는 문구를 사진 위에 얹어 두면 무단 사용을 어느 정도 막을 수 있고, 사진을 나눠 준 상대에게도 출처가 함께 남습니다. 이 도구는 사진을 서버로 보내지 않고 브라우저 안에서 문구를 그리고, 글자 크기·투명도·색상·회전각·위치와 바둑판 반복 패턴을 조절해 한 장씩 저장합니다. 저장할 때 EXIF·GPS 위치정보도 함께 지워집니다.</p>
+
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">1</span>워터마크 문구 입력 — 한글·영문 모두 가능</h3>
+          <p>입력란에 <strong>© 2027 모두닷</strong>, <strong>무단 전재 금지</strong>, <strong>상호·연락처</strong>처럼 표시할 문구를 적습니다. 한글과 영문, 숫자, 기호를 모두 쓸 수 있고 최대 60자까지 입력됩니다. 글자 크기는 사진 너비에 대한 비율(%)로 정해지므로 가로 사진이든 세로 사진이든 비슷한 비율의 크기로 찍히며, 슬라이더 옆에 현재 사진 기준의 실제 픽셀 크기가 함께 표시됩니다. 문구를 지우면 미리보기에서 워터마크가 사라지고 저장 버튼이 잠깁니다.</p>
+        </article>
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">2</span>투명도와 색상 — 밝은 사진·어두운 사진 모두 읽히게</h3>
+          <p>투명도는 5~100% 범위에서 조절합니다. 사진을 가리지 않으면서 존재감을 남기려면 30~50%가 무난하고, 도용 방지가 목적이면 50~70%로 올립니다. 색상은 흰색·검정·회색을 한 번에 고르거나 직접 선택할 수 있습니다. <strong>가독성 그림자</strong>를 켜 두면 밝은 글자에는 검은 그림자가, 어두운 글자에는 밝은 그림자가 자동으로 붙어 복잡한 배경 위에서도 문구가 읽힙니다.</p>
+        </article>
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">3</span>회전과 위치 9곳 — 한 곳에만 넣거나 대각선으로</h3>
+          <p>회전 슬라이더는 -90°부터 90°까지 조절할 수 있어 -30°~-45°로 두면 흔히 보는 대각선 워터마크가 됩니다. 위치는 좌상단·상단 중앙·우상단·좌측 중앙·가운데·우측 중앙·좌하단·하단 중앙·우하단 9곳 중에서 고르며 기본값은 우하단입니다. 회전을 적용해도 문구가 사진 밖으로 잘리지 않도록 회전된 글자의 외곽 상자 전체를 기준으로 사진 안에 배치합니다.</p>
+        </article>
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">4</span>바둑판 반복 패턴으로 도용을 막기</h3>
+          <p><strong>바둑판 반복(타일 패턴)</strong>을 켜면 사진 전체에 같은 문구가 행마다 반씩 엇갈린 격자 모양으로 반복됩니다. 한쪽 모서리에만 넣은 워터마크는 그 부분만 잘라내면 사라지지만, 반복 패턴은 일부를 잘라내도 다른 문구가 남아 도용 방지에 유리합니다. 글자 크기를 4~6%로 줄이면 촘촘하게, 8~12%로 키우면 크고 드물게 찍힙니다. 타일 모드에서는 위치 선택이 잠깁니다.</p>
+        </article>
+      </div>
+
+      <div class="callout">
+        <h3>워터마크를 넣을 때 알면 좋은 점</h3>
+        <p>① 저장한 결과는 픽셀에 문구가 합쳐진 한 장의 이미지라 나중에 문구만 따로 끌 수 없습니다. 원본 파일은 따로 보관하세요. ② 투명도가 너무 낮으면 문구가 잘 안 보이고, 너무 높으면 사진의 내용을 가립니다. ③ 워터마크가 없는 넓은 면을 잘라내면 일부 문구가 사라질 수 있으니 반복 패턴이나 주요 피사체 가까운 위치도 함께 검토하세요. ④ 상호·저작권자·연락처를 넣으면 출처 표시에 도움이 됩니다.</p>
+      </div>
+      <div class="callout">
+        <h3>더 읽어 보기 · 함께 쓰면 좋은 도구</h3>
+        <p>워터마크 위치를 맞추기 전에 <a href="./crop.html">이미지 자르기·회전</a>으로 구도를 다듬고, 사진 속 개인정보를 가리려면 <a href="./mask.html">개인정보 마스킹</a>, 용량을 줄이려면 <a href="./index.html">압축·변환기</a>를 이용해 보세요. 사진 위치정보를 지우는 방법은 <a href="./guide-exif.html">GPS 위치정보 지우기 가이드</a>에 정리했습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <p>워터마크에 대해 많이 묻는 것들</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>사진이 서버로 전송되나요?</summary>
+          <div class="faq-a"><p>아니요. 이 도구는 HTML Canvas와 JavaScript만으로 이용자의 브라우저 안에서 동작합니다. 사진을 열고, 문구를 그리고, 저장하는 모든 과정이 기기 안에서만 이뤄지며 사진이나 파일 내용이 서버로 전송되거나 저장되지 않습니다. 페이지에 표시되는 광고(Google AdSense)만 별도의 외부 스크립트를 사용합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>한글로도 워터마크를 넣을 수 있나요?</summary>
+          <div class="faq-a"><p>네. 한글·영문·숫자·기호를 모두 쓸 수 있습니다. 글꼴은 기기에 설치된 Pretendard, Apple SD Gothic Neo, 맑은 고딕, Noto Sans KR 중 사용 가능한 글꼴을 순서대로 쓰므로 기기마다 글자 모양이 조금 다를 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>어떤 이미지 형식과 크기를 지원하나요?</summary>
+          <div class="faq-a"><p>JPG(JPEG), PNG, WebP 이미지를 한 장씩 최대 50MB까지 지원합니다. 저장 포맷은 원본 유지, PNG, JPG, WebP 중 고를 수 있습니다. HEIC 사진은 먼저 HEIC 변환기에서 JPG로 바꿔 주세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>투명도는 몇 %가 좋나요?</summary>
+          <div class="faq-a"><p>사진을 가리지 않으면서 출처를 남기려면 30~50%, 무단 사용을 막는 것이 목적이면 50~70%를 권장합니다. 5%처럼 너무 낮으면 모니터나 휴대폰에 따라 문구가 거의 보이지 않을 수 있습니다.</p></div>
+        </details>
+        <details class="faq-more">
+          <summary>질문 더 보기 (4개)</summary>
+          <div class="faq-more-list">
+        <details class="faq-item">
+          <summary>워터마크가 사진 밖으로 잘리지 않나요?</summary>
+          <div class="faq-a"><p>아니요. 회전 각도와 관계없이 회전된 문구의 외곽 상자 전체가 사진 테두리 안에 들어오도록 배치합니다. 위치 9곳과 회전 -90~90°를 조합해도 문구가 잘리지 않습니다. 다만 바둑판 반복 모드에서는 격자가 사진 가장자리 밖까지 이어지므로 가장자리의 문구는 일부만 보일 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>바둑판 반복 패턴은 어떻게 쓰나요?</summary>
+          <div class="faq-a"><p>바둑판 반복(타일 패턴)을 켜면 같은 문구가 사진 전체에 행마다 엇갈린 격자로 반복됩니다. 일부를 잘라내도 문구가 남아 도용 방지에 유리합니다. 반복 모드에서는 위치 선택이 잠기고 글자 크기·투명도·색상·회전이 모든 반복 문구에 똑같이 적용됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>저장할 때 화질과 EXIF는 어떻게 되나요?</summary>
+          <div class="faq-a"><p>저장할 때 캔버스에 다시 그려 인코딩하므로 EXIF·GPS 위치정보·XMP·IPTC가 제거되고, 결과 파일을 다시 검사해 메타데이터가 없는지 확인합니다. JPG·WebP는 화질 슬라이더(기본 92%)가 적용되고 PNG는 무손실로 저장됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>워터마크를 나중에 지울 수 있나요?</summary>
+          <div class="faq-a"><p>저장한 결과 파일은 문구가 픽셀에 합쳐진 한 장의 이미지라 워터마크만 따로 끄거나 지울 수 없습니다. 원본 파일은 수정하지 않으니 문구를 바꾸고 싶으면 원본을 다시 열어 새로 저장하세요. 반대로 내 사진에 넣은 워터마크를 남이 완벽히 지우기는 어렵지만, 문구가 없는 부분만 잘라내면 일부가 사라질 수 있다는 점은 알아 두세요.</p></div>
+        </details>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <div class="wrap"><div class="ad-slot" data-ad-slot="watermark-bottom" aria-hidden="true"></div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+    <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./index.html">이미지 압축·변환</a>
+      <a href="./crop.html">이미지 자르기</a>
+      <a href="./watermark.html">워터마크</a>
+      <a href="./mask.html">개인정보 마스킹</a>
+      <a href="./id-photo.html">증명사진 규격</a>
+      <a href="./heic.html">HEIC 변환</a>
+      <a href="./favicon.html">파비콘</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2027 모두닷. 모든 도구는 무료로 제공됩니다.</span>
+    <span>문의 <a href="mailto:contact@modudot.com">contact@modudot.com</a></span>
+    <span>최종 검토일 2027-01-02</span>
+    <span>모든 이미지 처리는 이용자의 브라우저 안에서만 이뤄집니다.</span>
+  </div>
+</footer>
+
+<script src="./core.js?v=18" defer></script>
+<script src="./watermark.js?v=18" defer></script>
+<script src="./share.js?v=18" defer></script>
+<script src="./pwa.js?v=18" defer></script>
+</body>
+</html>

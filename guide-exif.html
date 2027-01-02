@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>사진 EXIF 개인정보 삭제 — 카톡·당근 올리기 전 위치정보(GPS) 지우는 법 | 모두닷</title>
+<meta name="description" content="사진에는 촬영지 GPS 좌표와 기기·촬영 시각이 EXIF로 숨어 있습니다. 카톡 원본·일반 전송의 차이, 당근·카페·블로그에 올리기 전 주의점, 아이폰·갤럭시 위치 기록 끄는 법, 브라우저에서 EXIF 개인정보를 지우는 절차를 정리했습니다.">
+<meta name="keywords" content="사진 EXIF 개인정보 삭제, 사진 위치정보 삭제, EXIF 제거, GPS 위치정보, 사진 메타데이터, 카톡 원본 전송 위치정보, 당근 사진 위치, 아이폰 카메라 위치 끄기, 갤럭시 위치 태그 끄기, EXIF 확인">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://imagetool.modudot.com/guide-exif.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="사진 EXIF 개인정보 삭제 — 카톡·당근 올리기 전 위치정보(GPS) 지우는 법 | 모두닷">
+<meta property="og:description" content="사진에는 촬영지 GPS 좌표와 기기·촬영 시각이 EXIF로 숨어 있습니다. 카톡 원본·일반 전송의 차이, 당근·카페·블로그에 올리기 전 주의점, 아이폰·갤럭시 위치 기록 끄는 법, 브라우저에서 EXIF 개인정보를 지우는 절차를 정리했습니다.">
+<meta property="og:url" content="https://imagetool.modudot.com/guide-exif.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-30">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="사진 EXIF 개인정보 삭제 — 카톡·당근 올리기 전 위치정보(GPS) 지우는 법 | 모두닷">
+<meta name="twitter:description" content="사진에는 촬영지 GPS 좌표와 기기·촬영 시각이 EXIF로 숨어 있습니다. 카톡 원본·일반 전송의 차이, 당근·카페·블로그에 올리기 전 주의점, 아이폰·갤럭시 위치 기록 끄는 법, 브라우저에서 EXIF 개인정보를 지우는 절차를 정리했습니다.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=18">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://imagetool.modudot.com/guide-exif.html#article",
+      "headline": "사진 EXIF 개인정보 삭제 — 카톡·당근 올리기 전 위치정보(GPS) 지우는 법",
+      "description": "사진에는 촬영지 GPS 좌표와 기기·촬영 시각이 EXIF로 숨어 있습니다. 카톡 원본·일반 전송의 차이, 당근·카페·블로그에 올리기 전 주의점, 아이폰·갤럭시 위치 기록 끄는 법, 브라우저에서 EXIF 개인정보를 지우는 절차를 정리했습니다.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@type": "Organization",
+        "name": "modudot 이미지 툴",
+        "url": "https://imagetool.modudot.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "modudot 이미지 툴",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://imagetool.modudot.com/favicon.svg"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://imagetool.modudot.com/guide-exif.html"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "modudot 이미지 툴",
+        "url": "https://imagetool.modudot.com/"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "사진 EXIF·GPS 위치정보 제거"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "modudot 이미지 툴",
+          "item": "https://imagetool.modudot.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "가이드",
+          "item": "https://imagetool.modudot.com/#guide"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "사진 위치정보(GPS) 지우는 법",
+          "item": "https://imagetool.modudot.com/guide-exif.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "카카오톡으로 보내면 사진 위치정보가 지워지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "카카오톡의 일반 ‘사진’ 전송은 사진을 재압축·재인코딩하면서 EXIF·GPS를 대체로 제거합니다. 그러나 ‘원본’ 전송이나 파일 첨부로 보내면 원본 파일이 그대로 전달되어 촬영지 좌표와 촬영 시각이 남습니다. 위치가 민감한 사진이라면 전송 전에 미리 지워 두는 것이 확실합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "위치정보를 지우면 사진 화질도 떨어지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 도구의 ‘위치정보·EXIF만 제거’ 프리셋은 화질 100%, 원본 크기, 원본 포맷으로 다시 저장해 손실을 최소화합니다. PNG는 무손실이라 화질 손실이 없고, JPG·WebP는 다시 인코딩하는 과정에서 아주 미세한 차이가 생길 수 있습니다. 다만 재인코딩 시 파일 크기가 원본보다 커질 수 있으니(예: 10MB 사진 → 20MB 이상), 결과 파일의 용량을 확인하고 원하는 경우 원본과 비교해 내려받으세요. 원본 파일은 그대로 두고 결과를 새 파일로 내려받습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "아이폰이나 갤럭시에서 앞으로 찍는 사진의 위치 기록을 끄려면 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아이폰은 설정 → 개인정보 보호 및 보안 → 위치 서비스 → 카메라에서 ‘안 함’을 고릅니다. 갤럭시는 카메라 앱 설정에서 ‘위치 태그’를 끄고, 픽셀은 카메라 설정 → 추가 설정 → ‘위치 저장’을 끕니다. 이 설정은 앞으로 찍는 사진에만 적용되므로 이미 찍은 사진은 위치 조정이나 이 도구로 따로 지워야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "이 도구로 위치정보를 지우면 어떤 정보까지 사라지고, 휴대폰에서도 쓸 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사진을 다시 그려 저장하는 방식이라 EXIF(기기·촬영 시각·방향), GPS 위도·경도·고도, XMP, IPTC와 PNG 텍스트·eXIf 청크가 모두 빠집니다. 결과 파일을 한 번 더 검사해 ‘위치·메타데이터 없음’을 확인해 보여 줍니다. 휴대폰 브라우저에서도 쓸 수 있고 여러 장을 한 번에 처리해 개별 또는 ZIP으로 받을 수 있으며, 사진은 서버로 전송되지 않습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/" aria-current="page">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-exif.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">이미지 편집기 홈</a>
+            <a href="./crop.html">이미지 자르기·회전</a>
+            <a href="./watermark.html">이미지 워터마크</a>
+            <a href="./mask.html">개인정보 마스킹</a>
+            <a href="./id-photo.html">증명사진 규격</a>
+            <a href="./heic.html">HEIC 변환</a>
+            <a href="./favicon.html">파비콘 생성기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-exif.html">사진 GPS 위치정보 지우기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<section class="page-head">
+  <div class="wrap">
+    <span class="crumb">모두닷 이미지 툴 › 가이드</span>
+    <h1>사진 EXIF 개인정보 삭제 — 카톡·당근 올리기 전 위치정보(GPS) 지우는 법</h1>
+    <p>사진에는 눈에 보이지 않는 EXIF 메타데이터가 함께 저장되고, 그 안에는 촬영지의 GPS 위도·경도까지 들어 있습니다. 위치가 남는 경로와 스마트폰 설정, 이 도구로 한 번에 지우는 방법을 정리했습니다.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap"><div class="ad-slot" data-ad-slot="guide-exif-top" aria-hidden="true"></div></div>
+  <div class="wrap">
+    <article class="prose">
+      <div class="meta"><span>운영 모두닷</span><span>최신 수정 2027-01-02</span><span>읽는 시간 약 6분</span></div>
+
+      <p><a class="btn primary" href="./index.html#tool">이미지 위치정보 삭제하러 가기 →</a></p>
+
+      <h2>사진 한 장에 숨어 있는 위치정보, 어디에 들어 있나</h2>
+      <p>스마트폰으로 찍은 사진 파일에는 화면에 보이는 픽셀 외에 <strong>EXIF</strong>(교환 이미지 파일 형식)라는 정보 영역이 함께 저장됩니다. 제조사와 기기 모델, 렌즈, 셔터 속도·조리개·ISO 같은 촬영 설정, 촬영 날짜와 시각, 사진 방향(Orientation), 그리고 카메라의 위치 권한이 켜져 있었다면 <strong>촬영지의 GPS 위도·경도와 고도</strong>까지 들어갑니다.</p>
+      <p>JPEG 파일은 헤더 뒤의 APP1 세그먼트에, PNG는 <code>tEXt</code>·<code>iTXt</code>·<code>eXIf</code> 같은 청크에 메타데이터가 들어가며, XMP(편집 이력·키워드)와 IPTC(저작권·설명)도 함께 붙을 수 있습니다. GPS 좌표는 ‘북위 37도 33분 00초, 동경 126도 58분 40초’ 같은 도·분·초 값으로 저장되는데, 이를 십진수로 바꾸면 37.550000, 126.977778처럼 지도 앱에 바로 찍을 수 있는 숫자가 됩니다. 야외에서 기록된 좌표는 오차가 수 미터 안팎에 불과해 건물 한 채를 특정할 수 있을 정도입니다.</p>
+      <p>카메라 앱이 위치 정보를 기록하는 것은 사진을 지도에서 찾아보거나 장소별로 묶어 보기 편하게 하려는 기능입니다. 문제는 그 좌표가 파일 안에 고스란히 남아, 사진을 받은 다른 사람에게도 함께 간다는 점입니다.</p>
+
+      <h2>카톡·당근·카페에 올리면 다 지워질까? — 경로마다 다릅니다</h2>
+      <p>같은 사진이라도 <strong>어떤 경로로 넘기느냐</strong>에 따라 파일에 남는 정보가 달라집니다. 메신저·SNS에 ‘사진’으로 올리면 서비스가 화면 표시용으로 크기를 줄이고 다시 압축하는 과정에서 EXIF·GPS가 대체로 빠집니다. 반대로 <strong>‘원본’, ‘파일’, 이메일 첨부, 클라우드 공유 링크</strong>처럼 파일을 손대지 않고 넘기는 경로는 위치정보가 그대로 따라갑니다.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>올리는 경로별 원본 파일·위치정보 전달 차이</caption>
+          <thead><tr><th>올리는 경로</th><th>원본 파일이 그대로 가나요?</th><th>위치정보 결과</th></tr></thead>
+          <tbody>
+            <tr><td>카카오톡 일반 ‘사진’ 전송</td><td>아니요 — 재압축·재인코딩</td><td>대체로 제거됨</td></tr>
+            <tr><td>카카오톡 ‘원본’·파일 전송</td><td>예 — 원본 그대로</td><td>위치정보 그대로 남음</td></tr>
+            <tr><td>이메일 첨부·클라우드 공유 링크</td><td>예</td><td>남음</td></tr>
+            <tr><td>당근·중고거래 앱 사진 첨부</td><td>앱이 변환하는 경우가 많음</td><td>보통 제거되지만 채팅 ‘원본’ 첨부는 주의</td></tr>
+            <tr><td>네이버 카페·블로그·파일 게시판</td><td>일반 사진은 변환, 원본 첨부·파일은 그대로</td><td>경로마다 다름</td></tr>
+            <tr><td>인스타그램 등 SNS</td><td>재인코딩</td><td>대체로 제거됨</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>특히 카카오톡의 <strong>‘원본 전송’</strong>은 사진을 재압축하지 않고 원본 파일을 그대로 보내는 기능이어서, 받는 사람이 파일을 저장하면 촬영지 좌표와 촬영 시각까지 확인할 수 있습니다. 반면 일반 ‘사진’ 전송은 해상도를 줄이고 다시 저장하며 메타데이터를 대개 떼어 냅니다. 서비스 정책과 앱 버전은 바뀔 수 있으므로, “여기 올리면 알아서 지워 주겠지”보다 <strong>올리기 전에 직접 지우는 쪽</strong>이 확실합니다.</p>
+      <p>집에서 찍은 중고 물건 사진, 집 안 인테리어 사진, 데이트·병원·학교처럼 생활 반경이 드러나는 사진은 위치와 함께 기기·촬영 시각까지 남는다는 점을 기억하세요. 블로그·카페에 원본 파일을 첨부하는 글도 같은 이유로 주의가 필요합니다.</p>
+
+      <h2>스마트폰 기본 설정으로 앞으로 찍는 사진의 위치 기록 끄기</h2>
+      <h3>아이폰(iOS)</h3>
+      <ul>
+        <li><strong>설정 → 개인정보 보호 및 보안 → 위치 서비스 → 카메라</strong>로 들어가 ‘위치 접근 허용’을 <strong>안 함</strong>으로 바꿉니다. 맨 위의 ‘위치 서비스’ 전체 스위치는 끄지 마세요. 지도·배달·나의 찾기 같은 다른 앱까지 멈춥니다.</li>
+        <li>대략적인 위치만 남기고 싶다면 ‘앱을 사용하는 동안’을 고른 뒤 <strong>정확한 위치</strong> 토글만 끄는 방법도 있습니다.</li>
+        <li>이미 찍은 사진은 사진 앱에서 사진을 열고 정보(i) 또는 더보기 → <strong>위치 조정</strong> → <strong>위치 없음</strong>을 누릅니다.</li>
+        <li>사진을 공유할 때만 위치를 빼고 싶다면 공유 화면의 <strong>옵션</strong>에서 ‘위치’를 끄면 되고, ‘모든 사진 데이터’처럼 원본과 메타데이터를 함께 보내는 옵션은 꺼 두세요.</li>
+      </ul>
+      <h3>갤럭시(삼성)</h3>
+      <ul>
+        <li>카메라 앱을 열고 왼쪽 위 톱니바퀴(설정) → <strong>위치 태그</strong>를 꺼 줍니다.</li>
+        <li>이미 찍은 사진은 갤러리에서 사진을 연 뒤 더보기 → <strong>상세 정보</strong> → <strong>편집</strong> → 위치 정보 삭제 → 저장을 누릅니다.</li>
+      </ul>
+      <h3>그 밖의 안드로이드 폰</h3>
+      <ul>
+        <li>픽셀(구글 카메라): 카메라 → 설정 → 추가 설정 → <strong>위치 저장</strong> 끄기.</li>
+        <li>샤오미 등 제조사마다 이름이 조금씩 다릅니다(‘위치 정보 저장’, ‘위치 태그’ 등). 카메라 설정에서 ‘위치’가 들어간 항목을 찾아 끄면 됩니다.</li>
+      </ul>
+      <p class="note">카메라 설정을 바꾸면 <strong>그다음부터 찍는 사진</strong>에만 적용됩니다. 이미 찍어 둔 사진은 여전히 위치정보를 품고 있으니, 아래 도구로 한 번에 지우는 것이 좋습니다.</p>
+
+      <h2>이미 찍은 사진은 imagetool로 기기 안에서 한 번에 지우기</h2>
+      <p>모두닷 이미지 툴은 사진을 서버로 보내지 않고 브라우저 안에서만 읽고 다시 저장합니다. 사진을 추가하는 순간 어떤 메타데이터가 들어 있는지 먼저 보여 주고, 압축·변환과 함께 EXIF·GPS를 제거한 뒤 결과 파일을 다시 검사합니다.</p>
+      <ol>
+        <li><strong>사진 추가</strong>: imagetool.modudot.com에서 ‘파일 선택’을 누르거나 사진을 페이지로 끌어다 놓습니다. 여러 장을 한 번에 추가할 수 있고, JPG·PNG·WebP·GIF·BMP·AVIF를 장당 최대 50MB까지 처리합니다.</li>
+        <li><strong>위치정보 확인</strong>: 추가하면 바로 분석이 시작됩니다. 카메라 제조사·모델, 촬영 일시, 방향과 함께 위치정보가 있으면 빨간 ‘⚠️ 위치정보 포함’ 배지와 위도·경도(예: 36.358400, 127.381700)가 표시됩니다.</li>
+        <li><strong>프리셋 선택</strong>: 원클릭 프리셋에서 <strong>‘위치정보·EXIF만 제거’</strong>를 누릅니다. 화질 100%, 원본 크기, 원본 포맷 그대로 다시 저장해 재압축에 따른 화질 손실을 최소화하는 설정입니다. 결과 파일 이름에는 <code>-clean</code>이 붙습니다(예: <code>가방-clean.jpg</code>).</li>
+        <li><strong>결과 검증</strong>: 결과 카드에서 ‘✅ 위치·메타데이터 없음 — 결과 파일 재검사 통과’ 문구를 확인합니다. 도구가 결과 파일을 한 번 더 검사해 EXIF·GPS·XMP·IPTC가 남아 있지 않은지 확인한 것입니다.</li>
+        <li><strong>저장</strong>: 각 사진의 다운로드를 누르거나 ‘⬇ ZIP 일괄 다운로드’로 한 번에 받습니다. 원본 파일은 덮어쓰지 않습니다.</li>
+      </ol>
+      <p>사진 용량도 같이 줄이고 싶다면 프리셋의 ‘웹 업로드용 압축’(JPG·화질 80%·최대 1920px)이나 ‘WebP 변환’을 골라도 EXIF·GPS는 함께 제거됩니다. 신분증·통장사본·계약서처럼 사진 속 글자 자체를 가려야 한다면 <a href="./mask.html">개인정보 마스킹·모자이크기</a>에서 영역을 가린 뒤 저장하세요.</p>
+      <p>아이폰의 HEIC 원본은 브라우저가 직접 열지 못해 이 페이지에서 처리할 수 없습니다. 이 경우 카메라 설정의 형식을 ‘호환성 높음’(JPG)으로 바꾸거나 휴대폰에서 JPG로 변환한 뒤 이용하세요.</p>
+
+      <h2>지우기 전에 알아 둘 점과 흔한 실수</h2>
+      <ul>
+        <li><strong>메타데이터만 지운다고 사진 속 단서까지 사라지지는 않습니다.</strong> 간판, 건물 외벽, 창밖 풍경, 유리 반사처럼 사진 내용 자체에서 장소를 읽을 수 있는 경우가 있습니다.</li>
+        <li><strong>스크린샷으로 대신 올리기</strong>는 GPS는 대개 없지만 해상도와 화질이 떨어지고, 다른 메타데이터까지 완전히 사라진다고 보장하기 어렵습니다. 원본에서 위치정보만 지우는 편이 깔끔합니다.</li>
+        <li><strong>‘위치정보·EXIF만 제거’ 프리셋은 JPG·WebP를 100% 품질로 다시 인코딩</strong>하므로 아주 미세한 재압축 차이가 생길 수 있습니다. PNG는 무손실이라 화질 손실이 없습니다. 재인코딩 과정에서 파일 크기가 원본보다 커질 수도 있습니다.</li>
+        <li><strong>지운 파일을 다른 앱에서 다시 저장·편집할 때</strong> 새 위치정보가 붙지 않는지 확인하세요. 편집기에서 다시 내보내도 위치정보가 없는 채로 유지되는 경우가 대부분이지만, 원본으로 복원하거나 다시 찍으면 되살아납니다.</li>
+        <li><strong>원본은 따로 백업</strong>해 두세요. 같은 사진을 나중에 추억용으로 지도에 남기고 싶을 때 원본이 필요할 수 있습니다.</li>
+      </ul>
+
+      <div class="callout">
+        <h3>사진 올리기 전에 위치정보부터 지우기</h3>
+        <p>사진을 추가하는 즉시 GPS 포함 여부를 확인하고, ‘위치정보·EXIF만 제거’ 프리셋으로 한 번에 지운 뒤 결과 파일을 다시 검사할 수 있습니다. 모든 처리는 기기 안에서만 이뤄지고 사진은 서버로 전송되지 않습니다.</p>
+        <p style="margin-top:12px"><a class="btn primary" href="./index.html#tool">이미지 위치정보 삭제하러 가기 →</a> <a class="btn ghost" href="./index.html#guide">사용 가이드 보기</a></p>
+      </div>
+
+      <h2 id="faq">자주 묻는 질문</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>카카오톡으로 보내면 사진 위치정보가 지워지나요?</summary>
+          <div class="faq-a"><p>카카오톡의 일반 ‘사진’ 전송은 사진을 재압축·재인코딩하면서 EXIF·GPS를 대체로 제거합니다. 그러나 ‘원본’ 전송이나 파일 첨부로 보내면 원본 파일이 그대로 전달되어 촬영지 좌표와 촬영 시각이 남습니다. 위치가 민감한 사진이라면 전송 전에 미리 지워 두는 것이 확실합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>위치정보를 지우면 사진 화질도 떨어지나요?</summary>
+          <div class="faq-a"><p>이 도구의 ‘위치정보·EXIF만 제거’ 프리셋은 화질 100%, 원본 크기, 원본 포맷으로 다시 저장해 손실을 최소화합니다. PNG는 무손실이라 화질 손실이 없고, JPG·WebP는 다시 인코딩하는 과정에서 아주 미세한 차이가 생길 수 있습니다. 다만 재인코딩 시 파일 크기가 원본보다 커질 수 있으니(예: 10MB 사진 → 20MB 이상), 결과 파일의 용량을 확인하고 원하는 경우 원본과 비교해 내려받으세요. 원본 파일은 그대로 두고 결과를 새 파일로 내려받습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>아이폰이나 갤럭시에서 앞으로 찍는 사진의 위치 기록을 끄려면 어떻게 하나요?</summary>
+          <div class="faq-a"><p>아이폰은 설정 → 개인정보 보호 및 보안 → 위치 서비스 → 카메라에서 ‘안 함’을 고릅니다. 갤럭시는 카메라 앱 설정에서 ‘위치 태그’를 끄고, 픽셀은 카메라 설정 → 추가 설정 → ‘위치 저장’을 끕니다. 이 설정은 앞으로 찍는 사진에만 적용되므로 이미 찍은 사진은 위치 조정이나 이 도구로 따로 지워야 합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>이 도구로 위치정보를 지우면 어떤 정보까지 사라지고, 휴대폰에서도 쓸 수 있나요?</summary>
+          <div class="faq-a"><p>사진을 다시 그려 저장하는 방식이라 EXIF(기기·촬영 시각·방향), GPS 위도·경도·고도, XMP, IPTC와 PNG 텍스트·eXIf 청크가 모두 빠집니다. 결과 파일을 한 번 더 검사해 ‘위치·메타데이터 없음’을 확인해 보여 줍니다. 휴대폰 브라우저에서도 쓸 수 있고 여러 장을 한 번에 처리해 개별 또는 ZIP으로 받을 수 있으며, 사진은 서버로 전송되지 않습니다.</p></div>
+        </details>
+      </div>
+
+      <h2>함께 보면 좋은 페이지</h2>
+      <ul>
+        <li><a href="./index.html#guide">이미지 툴 사용 가이드 — 압축·포맷 변환·EXIF 제거</a></li>
+        <li><a href="./mask.html">개인정보 마스킹·모자이크기 — 신분증·계약서 가리기 + EXIF 제거</a></li>
+        <li><a href="./index.html#tool">이미지 툴 도구 열기 — 사진 압축·변환·위치정보 제거</a></li>
+        <li><a href="./crop.html">이미지 자르기·회전 — 비율 프리셋·90° 회전·좌우/상하 반전</a></li>
+        <li><a href="./watermark.html">이미지 워터마크 — 한글·영문 텍스트, 투명도·회전·바둑판 패턴</a></li>
+        <li><a href="./favicon.html">파비콘 생성기 — 16~512px PNG·favicon.ico·HTML 코드</a></li>
+      </ul>
+      <p><a href="./index.html">도구로 돌아가기</a> · <a href="./index.html#guide">사용 가이드</a> · <a href="./privacy.html">개인정보 처리방침</a> · <a href="./terms.html">이용약관</a> · <a href="mailto:contact@modudot.com">contact@modudot.com</a> · <a href="https://modudot.com/">모두닷 홈</a></p>
+    </article>
+  </div>
+  <div class="wrap"><div class="ad-slot" data-ad-slot="guide-exif-bottom" aria-hidden="true"></div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+        <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./index.html">이미지 압축·변환</a>
+      <a href="./crop.html">이미지 자르기</a>
+      <a href="./watermark.html">워터마크</a>
+      <a href="./mask.html">개인정보 마스킹</a>
+      <a href="./id-photo.html">증명사진 규격</a>
+      <a href="./heic.html">HEIC 변환</a>
+      <a href="./favicon.html">파비콘</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2027 모두닷. 모든 도구는 무료로 제공됩니다.</span>
+    <span>최종 검토일 2027-01-02</span>
+    <span>모든 이미지 처리는 이용자의 브라우저 안에서만 이뤄집니다.</span>
+  </div>
+</footer>
+<script src="./pwa.js?v=18" defer></script>
+</body>
+</html>

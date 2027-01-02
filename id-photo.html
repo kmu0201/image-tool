@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>증명사진 규격 자르기 — 여권사진·반명함·운전면허 크기 + 4×6 인화 시트 (서버 전송 없음) | 모두닷</title>
+<meta name="description" content="사진을 서버로 보내지 않고 브라우저 안에서 증명사진을 여권사진·반명함·운전면허·주민등록증·이력서 규격(413×531·354×472px)에 맞게 자르고, 4×6인치(1200×1800px) 인화 시트에 자동 배치해 저장합니다. EXIF·GPS 위치정보도 함께 제거.">
+<meta name="keywords" content="증명사진 여권사진 규격 자르기, 증명사진 규격, 증명사진 크기, 여권사진 규격, 여권사진 픽셀, 반명함 크기, 반명함 픽셀, 운전면허 사진 규격, 주민등록증 사진 규격, 이력서 사진, 증명사진 자르기, 4x6 인화, 증명사진 인화 시트, 413x531, 354x472">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://imagetool.modudot.com/id-photo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="증명사진 규격 자르기 — 여권사진·반명함·운전면허 크기 + 4×6 인화 시트 (서버 전송 없음) | 모두닷">
+<meta property="og:description" content="사진을 서버로 보내지 않고 브라우저 안에서 증명사진을 여권사진·반명함·운전면허·주민등록증·이력서 규격(413×531·354×472px)에 맞게 자르고, 4×6인치(1200×1800px) 인화 시트에 자동 배치해 저장합니다. EXIF·GPS 위치정보도 함께 제거.">
+<meta property="og:url" content="https://imagetool.modudot.com/id-photo.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="증명사진 규격 자르기 — 여권사진·반명함·운전면허 크기 + 4×6 인화 시트 (서버 전송 없음) | 모두닷">
+<meta name="twitter:description" content="사진을 서버로 보내지 않고 브라우저 안에서 증명사진을 여권사진·반명함·운전면허·주민등록증·이력서 규격(413×531·354×472px)에 맞게 자르고, 4×6인치(1200×1800px) 인화 시트에 자동 배치해 저장합니다. EXIF·GPS 위치정보도 함께 제거.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=18">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://imagetool.modudot.com/id-photo.html#app",
+      "name": "증명사진 규격 자르기 — 여권사진·반명함·운전면허 크기 + 4×6 인화 시트",
+      "url": "https://imagetool.modudot.com/id-photo.html",
+      "description": "브라우저 안에서만 증명사진을 여권사진·반명함·운전면허 규격으로 자르고 위치를 맞춰 4×6 인화 시트까지 만드는 무료 도구",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "browserRequirements": "JavaScript, HTML Canvas",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "규격 프리셋 — 여권·운전면허·주민등록증(3.5×4.5cm, 413×531px), 반명함·이력서(3×4cm, 354×472px)",
+        "드래그 · 확대 · 회전으로 얼굴 위치 맞추기",
+        "얼굴·어깨 가이드라인 오버레이 (저장 파일에는 미포함)",
+        "JPG · PNG 단일 증명사진 저장과 EXIF·GPS 자동 제거·재검사",
+        "4×6인치(10×15cm, 300dpi 1200×1800px) 인화 시트 자동 배치와 자르기 가이드선 옵션"
+      ],
+      "isPartOf": { "@id": "https://modudot.com/#website" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://imagetool.modudot.com/#website",
+      "url": "https://imagetool.modudot.com/",
+      "name": "모두닷 이미지 툴",
+      "inLanguage": "ko-KR",
+      "publisher": { "@id": "https://modudot.com/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://imagetool.modudot.com/id-photo.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "사진이 서버로 전송되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 이 도구는 HTML Canvas와 JavaScript만으로 이용자의 브라우저 안에서 동작합니다. 사진을 열고, 자르고 확대·회전해 규격에 맞추고, 인화 시트를 만들고, 결과를 저장하는 모든 과정이 기기 안에서만 이뤄지며 사진이나 파일 내용이 서버로 전송되거나 저장되지 않습니다. 페이지에 표시되는 광고(Google AdSense)만 별도의 외부 스크립트를 사용합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "규격 프리셋의 크기는 어떤 기준인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "여권·운전면허·주민등록증은 가로 3.5cm×세로 4.5cm(300dpi 기준 413×531px), 반명함·이력서는 가로 3cm×세로 4cm(300dpi 기준 354×472px)로 맞춥니다. 1인치는 2.54cm이므로 cm 값을 2.54로 나눈 뒤 300을 곱해 픽셀을 계산했습니다. 발급 기관의 온라인 신청 화면이 픽셀이나 용량을 따로 정했다면 그 값이 우선이니, 제출 직전에 안내를 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "4×6 인화 시트에는 사진이 몇 장 배치되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "4×6인치(약 10×15cm, 300dpi 1200×1800px) 용지에 규격에 맞춰 자동으로 배치합니다. 3.5×4.5cm(413×531px) 사진은 2열×3행으로 6장, 3×4cm(354×472px) 사진은 3열×3행으로 9장이 들어갑니다. 사진 사이에 간격과 여백을 두고 가운데 정렬하며, '자르기 가이드선'을 켜면 칼로 자를 위치를 점선으로 그려 저장합니다. 인화소에 파일을 맡길 때는 가이드선을 끄는 편이 깔끔합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "배경색을 바꾸거나 얼굴을 보정해 주나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 이 도구는 사진을 자르고 확대·회전해 규격 크기에 맞추는 도구이며, 배경을 지우거나 바꾸는 기능과 피부 보정 기능은 없습니다. 원본 사진의 배경이 그대로 들어가므로 흰색 등 규정 배경으로 찍은 사진을 준비해 주세요. 여권·운전면허·주민등록증은 배경색, 머리 길이 비율(정수리부터 턱까지 3.2~3.6cm), 안경·모자 착용 금지, 표정과 복장처럼 크기 외의 규정이 따로 있으니 촬영 단계에서 맞추고, 최종 접수 전에 발급 기관의 최신 규격을 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "정부 제출용 사진으로 바로 써도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 도구는 크기(픽셀)와 얼굴 위치를 맞추는 보조 도구이며, 접수·합격 가능 여부를 보증하지 않습니다. 공공기관 제출용 사진은 기관과 시점에 따라 세부 규정이 달라지고, 보정·합성 사진이나 6개월이 지난 사진은 반려될 수 있습니다. 가이드라인을 참고해 머리와 어깨 위치를 맞춘 뒤, 접수 전에 발급 기관의 공식 규격 안내를 한 번 더 확인해 주세요."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/" aria-current="page">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-exif.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">이미지 편집기 홈</a>
+            <a href="./crop.html">이미지 자르기·회전</a>
+            <a href="./watermark.html">이미지 워터마크</a>
+            <a href="./mask.html">개인정보 마스킹</a>
+            <a href="./id-photo.html">증명사진 규격</a>
+            <a href="./heic.html">HEIC 변환</a>
+            <a href="./favicon.html">파비콘 생성기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-exif.html">사진 GPS 위치정보 지우기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">모두닷 이미지 툴 · 증명사진 규격</span>
+    <div class="trust-badge" role="note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 100% 기기 내부 처리 · 서버 전송 없음</div>
+    <h1>증명사진 만들기</h1>
+    <p class="lead">사진을 끌어 얼굴 위치를 맞추고 규격 크기(413×531px·354×472px)로 저장하세요. 같은 사진을 4×6인치 인화 용지에 여러 장 배치한 시트도 바로 만들 수 있습니다. 모든 처리는 이 브라우저 안에서만 이뤄집니다.</p>
+  </div>
+</section>
+
+<main id="main">
+    <nav class="wrap crosslink-wrap" aria-label="다른 이미지 도구">
+    <div class="crosslink-grid">
+      <a class="crosslink-banner" href="./index.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M5 20h14"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">이미지 압축·포맷 변환·EXIF 제거</strong><strong class="crosslink-short">압축·변환</strong><span class="crosslink-desc"> 용량을 줄이고 JPG·PNG·WebP로 바꾸며 위치정보까지 제거</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./crop.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v13a2 2 0 0 0 2 2h13"/><path d="M3 6h13a2 2 0 0 1 2 2v13"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">이미지 자르기·회전·반전</strong><strong class="crosslink-short">자르기</strong><span class="crosslink-desc"> 비율 프리셋으로 자르고 90° 회전 · 좌우/상하 반전</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./watermark.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M12 9v7"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">이미지 워터마크 넣기</strong><strong class="crosslink-short">워터마크</strong><span class="crosslink-desc"> 한글·영문 문구, 투명도·회전·위치 9곳과 바둑판 반복</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./mask.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.8" cy="13" r="3"/><circle cx="17.2" cy="13" r="3"/><path d="M9.8 12.5c1.3-.9 3.1-.9 4.4 0"/><path d="M3.8 12 5 8.5M20.2 12 19 8.5"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">개인정보 마스킹·모자이크기</strong><strong class="crosslink-short">마스킹</strong><span class="crosslink-desc"> 신분증·계약서·번호판을 드래그로 가리고 EXIF까지 제거</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./heic.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17.5h2"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">아이폰 HEIC → JPG·PNG·WebP</strong><strong class="crosslink-short">HEIC 변환</strong><span class="crosslink-desc"> 브라우저 안에서 일괄 변환하고 바로 저장</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./favicon.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">파비콘 생성기 — 16~512px + ICO</strong><strong class="crosslink-short">파비콘</strong><span class="crosslink-desc"> 16·32·48·180·192·512px PNG와 favicon.ico, HTML 코드까지</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </nav>
+  <div class="wrap"><div class="ad-slot" data-ad-slot="id-photo-top" aria-hidden="true"></div></div>
+
+  <section class="section tool-section" id="tool" aria-labelledby="tool-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="tool-title">증명사진 규격 맞추기 · 4×6 인화 시트</h2>
+          <p>사진을 한 장 열고 규격을 고른 뒤, 끌어서 얼굴 위치를 맞추고 저장하세요.</p>
+        </div>
+        <span class="local-chip">서버 전송 없음 · 오프라인 처리</span>
+      </div>
+
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="사진 열기 — 클릭하거나 파일을 끌어다 놓으세요">
+        <div class="dropzone-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 16c.6-1.3 1.6-2 3-2s2.4.7 3 2"/><path d="M13.5 10h4.5M13.5 13.5h4.5"/></svg></div>
+        <strong>증명사진으로 만들 사진을 여기로 끌어다 놓거나 클릭해서 선택하세요</strong>
+        <span>한 장씩 · JPG · PNG · WebP · 최대 50MB</span>
+        <button type="button" class="btn primary" id="pick-btn">사진 선택</button>
+        <span class="dropzone-note">증명사진 같은 민감한 사진도 기기 밖으로 나가지 않습니다. 아이폰 HEIC 사진은 <a href="./heic.html">HEIC 변환기</a>에서 먼저 JPG로 바꿔 주세요.</span>
+        <input type="file" id="id-file-input" accept=".jpg,.jpeg,.jfif,.png,.webp,image/jpeg,image/png,image/webp" hidden>
+      </div>
+
+      <div id="alert" class="alert" role="alert" hidden></div>
+
+      <div id="idphoto-workspace" class="workspace idphoto-workspace" hidden>
+        <section class="panel idphoto-editor" aria-labelledby="editor-title">
+          <div class="editor-head">
+            <div>
+              <h2 id="editor-title">얼굴 위치 맞추기</h2>
+              <p class="editor-file" id="editor-file-name">—</p>
+            </div>
+            <div class="editor-actions">
+              <button type="button" class="btn tiny" id="change-image-btn"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m4.5 17 4.5-4.5 3.5 3.5 2.5-2.5 4.5 4.5"/></svg> 다른 사진</button>
+              <button type="button" class="btn tiny" id="reset-btn">↺ 처음 위치로</button>
+            </div>
+          </div>
+          <div class="badges mask-badges" id="id-badges"></div>
+
+          <div class="idphoto-controls" role="group" aria-label="규격과 위치 조절">
+            <div class="field-group">
+              <label for="id-spec">규격 프리셋</label>
+              <select id="id-spec">
+                <option value="passport" selected>여권 — 3.5×4.5cm · 413×531px</option>
+                <option value="half">반명함 — 3×4cm · 354×472px</option>
+                <option value="license">운전면허 — 3.5×4.5cm · 413×531px</option>
+                <option value="resident">주민등록증 — 3.5×4.5cm · 413×531px</option>
+                <option value="resume">이력서 — 3×4cm · 354×472px</option>
+              </select>
+              <p class="spec-desc" id="spec-desc">여권 · 3.5×4.5cm · 300dpi 413×531px</p>
+            </div>
+
+            <div class="field-group">
+              <div class="field-top">
+                <label for="id-zoom">확대</label>
+                <output id="id-zoom-value" for="id-zoom">100%</output>
+              </div>
+              <div class="slider-row">
+                <input type="range" id="id-zoom" min="100" max="400" step="1" value="100" aria-label="확대 비율">
+              </div>
+              <p class="field-hint">100%는 규격 칸을 가득 채우는 기본 크기입니다. 얼굴을 키우거나 줄여 보세요.</p>
+            </div>
+
+            <div class="field-group">
+              <div class="field-top">
+                <label for="id-rotate">회전</label>
+                <output id="id-rotate-value" for="id-rotate">0°</output>
+              </div>
+              <div class="slider-row">
+                <input type="range" id="id-rotate" min="-180" max="180" step="1" value="0" aria-label="회전 각도">
+              </div>
+              <p class="field-hint">기울어진 사진을 바로 세울 때 사용하세요. -180°~180° 범위에서 회전합니다.</p>
+            </div>
+
+            <label class="check-row" for="id-guides">
+              <input type="checkbox" id="id-guides" checked>
+              <span>얼굴·어깨 가이드라인 표시 (저장 파일에는 들어가지 않음)</span>
+            </label>
+          </div>
+
+          <div class="id-stage-wrap">
+            <div class="id-stage" id="id-stage">
+              <canvas id="id-canvas" class="id-canvas" width="413" height="531" aria-hidden="true"></canvas>
+              <canvas id="id-overlay" class="id-overlay" width="413" height="531" tabindex="0" aria-label="사진 이동 — 사진을 끌어서 얼굴 위치를 맞추세요"></canvas>
+            </div>
+            <p class="stage-hint"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3.5" width="10" height="17" rx="5"/><path d="M12 7.5v3"/></svg> 사진 위를 끌면 사진이 움직입니다. 확대·회전 슬라이더로 얼굴 크기와 기울기를 맞추세요. <svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17.5h2"/></svg> 휴대폰에서는 손가락으로 끌면 됩니다. 가이드라인은 저장 파일에 들어가지 않습니다.</p>
+          </div>
+
+          <div class="sheet-block">
+            <h3>4×6 인화 시트 미리보기 <span class="local-chip" id="sheet-count-chip">6장 배치</span></h3>
+            <p class="sheet-info" id="sheet-info">4×6인치 (10×15cm) · 300dpi 1200×1800px · 2열 × 3행 = 6장 배치</p>
+            <div class="sheet-stage-wrap">
+              <canvas id="sheet-canvas" class="sheet-canvas" width="1200" height="1800" aria-label="4×6 인화 시트 미리보기"></canvas>
+            </div>
+            <label class="check-row" for="sheet-guides" style="margin-top:10px">
+              <input type="checkbox" id="sheet-guides" checked>
+              <span>자르기 가이드선 표시 (저장 파일에 포함)</span>
+            </label>
+            <div class="sheet-actions">
+              <button type="button" class="btn" id="save-sheet-btn">⬇ 4×6 인화 시트 저장 (1200×1800px)</button>
+              <span class="file-note" id="sheet-note">JPG 92% · 한 장에 같은 사진을 여러 장 배치</span>
+            </div>
+          </div>
+
+          <div class="result-box">
+            <p class="field-label">저장 결과</p>
+            <p class="result-stats" id="id-result-stats">아직 저장하지 않았습니다.</p>
+            <div class="verify-line is-pending" id="id-result-verify">저장 버튼을 누르면 결과 파일을 만들고 EXIF·GPS·XMP·IPTC가 제거됐는지 다시 검사합니다.</div>
+            <p class="file-note" id="id-result-note" hidden></p>
+          </div>
+        </section>
+
+        <aside class="panel settings-panel idphoto-settings" aria-labelledby="save-title">
+          <h2 id="save-title">증명사진 저장 설정</h2>
+
+          <div class="field-group">
+            <label for="id-format">저장 포맷</label>
+            <select id="id-format">
+              <option value="jpg" selected>JPG</option>
+              <option value="png">PNG (무손실)</option>
+            </select>
+            <p class="field-hint" id="id-format-hint">JPG로 저장합니다. 온라인 제출은 보통 JPG를 받습니다.</p>
+          </div>
+
+          <div class="field-group" id="id-quality-group">
+            <div class="field-top">
+              <label for="id-quality">JPG 화질</label>
+              <output id="id-quality-value" for="id-quality">92%</output>
+            </div>
+            <input type="range" id="id-quality" min="10" max="100" step="1" value="92">
+            <p class="field-hint">JPG에 적용됩니다. PNG는 무손실 저장이라 화질 값이 적용되지 않습니다.</p>
+          </div>
+
+          <button type="button" class="btn primary save-btn" id="save-photo-btn">⬇ 증명사진 저장 (413×531px)</button>
+          <p class="field-hint save-note">저장할 때 Canvas로 다시 그려 <strong>EXIF · GPS 위치정보 · XMP · IPTC를 자동으로 제거</strong>하고, 저장 결과를 다시 검사해 메타데이터가 없는지 확인합니다.</p>
+
+          <p class="warn-box"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4 3.5 19h17z"/><path d="M12 9.5v4.5"/><circle cx="12" cy="16.6" r=".6" fill="currentColor" stroke="none"/></svg> <strong>정부 제출용 공식 규격 안내</strong> — 여권·운전면허·주민등록증 등은 배경색(흰색), 머리 길이 비율, 안경·모자 착용 금지, 표정 등 세부 규정이 기관·시점마다 다릅니다. 이 도구는 크기와 위치를 맞추는 보조 도구이며, 최종 접수 전에 발급 기관의 최신 규격을 반드시 확인하세요.</p>
+
+          <p class="local-note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 모든 처리는 이 브라우저 안에서만 실행됩니다. 증명사진은 서버로 전송되거나 저장되지 않습니다.</p>
+
+          <a class="crosslink-banner inline-link" href="./index.html"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m4.5 17 4.5-4.5 3.5 3.5 2.5-2.5 4.5 4.5"/></svg> 저장한 사진 용량 줄이기 — 사진 압축·변환기로 이동 →</a>
+          <a class="crosslink-banner inline-link" href="./heic.html"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17.5h2"/></svg> 아이폰 HEIC 사진이라면 — HEIC 변환기로 이동 →</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="ad-slot" data-ad-slot="id-photo-after-result" aria-hidden="true"></div></div>
+
+  <section class="section content-section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guide-title">사용 가이드</h2>
+        <p>증명사진 규격을 맞추고 4×6 인화 시트로 인쇄하기 전에 확인할 것들</p>
+      </div>
+      <p class="guide-intro">여권·운전면허·주민등록증 같은 신분증 사진과 이력서 사진은 크기가 조금씩 다르고, 온라인 제출 화면은 픽셀과 용량을 따로 요구하기도 합니다. 사진관에 가지 않고도 집에서 찍은 사진으로 규격을 맞추려면 자르기·확대·회전만 정확히 하면 됩니다. 이 도구는 사진을 서버로 보내지 않고 브라우저 안에서 규격 크기로 다시 그리며, 저장할 때 원본에 숨어 있는 EXIF·GPS 위치정보까지 함께 지웁니다.</p>
+
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">1</span>사진 열기 · 규격 프리셋 고르기</h3>
+          <p>JPG·PNG·WebP 사진을 한 장 끌어다 놓거나 <strong>사진 선택</strong>을 눌러 엽니다. 도구 영역의 <strong>규격 프리셋</strong>에서 여권(3.5×4.5cm, 300dpi 413×531px), 반명함(3×4cm, 354×472px), 운전면허(3.5×4.5cm), 주민등록증(3.5×4.5cm), 이력서(3×4cm) 중 하나를 고릅니다. 규격을 바꾸면 사진이 새 비율에 맞게 다시 맞춰지고, 증명사진 저장 버튼의 픽셀 크기와 4×6 인화 시트의 배치 장수도 함께 바뀝니다. 사진은 서버로 올라가지 않고 브라우저 안에서만 열립니다.</p>
+        </article>
+
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">2</span>드래그·확대·회전으로 얼굴 위치 맞추기</h3>
+          <p>사진 위를 마우스로 끌거나 휴대폰에서 손가락으로 끌면 사진이 이동합니다. <strong>확대</strong> 슬라이더는 100~400% 범위에서 사진을 키우고 줄이며, <strong>회전</strong> 슬라이더는 -180°~180° 범위에서 사진을 기울입니다. <strong>얼굴·어깨 가이드라인</strong>을 켜면 머리 타원, 눈 위치선, 어깨선이 점선으로 표시되어 위치를 맞추기 쉽습니다. 가이드라인은 미리보기용이며 저장 파일에는 들어가지 않습니다. 마음에 들지 않으면 <strong>처음 위치로</strong> 버튼을 눌러 되돌리세요.</p>
+        </article>
+
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">3</span>증명사진 저장 — JPG · PNG, 413×531px</h3>
+          <p>저장 설정에서 JPG 또는 PNG를 고르고 JPG 화질(기본 92%)을 정합니다. <strong>증명사진 저장</strong> 버튼을 누르면 지금 보이는 위치 그대로 규격 픽셀(413×531px 또는 354×472px)로 다시 그려 파일을 만듭니다. 저장할 때 Canvas로 다시 인코딩하므로 촬영 기기, 촬영 일시, GPS 위치정보 같은 EXIF 메타데이터가 자동으로 제거되고, 결과 파일을 다시 검사해 <strong>✅ 저장 결과 메타데이터 없음</strong>을 확인합니다. 원본 파일은 수정하지 않으므로 필요하면 언제든 다시 열어 다른 규격으로 저장할 수 있습니다.</p>
+        </article>
+
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">4</span>4×6 인화 시트로 한 장에 모아 인쇄하기</h3>
+          <p>사진관이나 편의점 인화기에서 흔히 쓰는 4×6인치(약 10×15cm, 300dpi 1200×1800px) 용지에 같은 사진을 여러 장 자동으로 배치합니다. 3.5×4.5cm 규격은 2열×3행 6장, 3×4cm 규격은 3열×3행 9장이 들어가며, 여백과 간격을 계산해 가운데 정렬합니다. <strong>자르기 가이드선</strong>을 켜면 자를 위치를 점선으로 그린 인화 시트를 저장하고, 끄면 사진만 깔끔하게 배치합니다. 저장한 파일을 인화소에 가져가 4×6 크기로 출력한 뒤 가이드선을 따라 자르면 됩니다.</p>
+        </article>
+      </div>
+
+      <div class="callout">
+        <h3>정부 제출용 공식 규격은 최종 접수 전에 확인하세요</h3>
+        <p>여권·운전면허·주민등록증 등 공공기관 제출용 사진은 배경색(흰색), 머리 길이 비율(여권 기준 정수리부터 턱까지 3.2~3.6cm), 안경·모자 착용 금지, 표정, 6개월 이내 촬영 여부 등 세부 규정이 기관과 시점마다 다릅니다. 이 도구는 크기와 위치를 맞추는 보조 도구로 합격·접수 가능 여부를 보증하지 않으니, 최종 접수 전에 발급 기관의 최신 사진 규격을 반드시 확인하세요.</p>
+      </div>
+
+      <div class="callout">
+        <h3>개인정보 안내 — 사진은 기기 밖으로 나가지 않습니다</h3>
+        <p>모든 사진은 이용자의 브라우저 안에서만 처리되며 서버로 전송되거나 저장되지 않습니다. 증명사진에는 얼굴이라는 민감한 개인정보가 담겨 있으므로, 공유가 끝난 파일은 필요 이상으로 돌아다니지 않게 관리하고, 원본에는 위치정보가 남아 있을 수 있으니 이 도구로 저장해 EXIF·GPS를 함께 지우는 습관이 좋습니다.</p>
+      </div>
+
+      <div class="callout">
+        <h3>더 읽어 보기</h3>
+        <p>사진 위치정보가 남는 경로와 지우는 방법은 <a href="./guide-exif.html">사진 위치정보(GPS) 지우는 가이드</a>에, 저장한 증명사진의 용량을 더 줄이거나 WebP로 바꾸는 방법은 <a href="./index.html">사진 압축·변환기</a>에, 아이폰에서 찍은 HEIC 사진을 JPG로 바꾸는 방법은 <a href="./heic.html">HEIC → JPG·PNG·WebP 변환기</a>에 정리했습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <p>개인정보 보호, 규격 기준, 4×6 인화 시트에 대해 많이 묻는 것들</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>사진이 서버로 전송되나요?</summary>
+          <div class="faq-a"><p>아니요. 이 도구는 HTML Canvas와 JavaScript만으로 이용자의 브라우저 안에서 동작합니다. 사진을 열고, 자르고 확대·회전해 규격에 맞추고, 인화 시트를 만들고, 결과를 저장하는 모든 과정이 기기 안에서만 이뤄지며 사진이나 파일 내용이 서버로 전송되거나 저장되지 않습니다. 페이지에 표시되는 광고(Google AdSense)만 별도의 외부 스크립트를 사용합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>규격 프리셋의 크기는 어떤 기준인가요?</summary>
+          <div class="faq-a"><p>여권·운전면허·주민등록증은 가로 3.5cm×세로 4.5cm(300dpi 기준 413×531px), 반명함·이력서는 가로 3cm×세로 4cm(300dpi 기준 354×472px)로 맞춥니다. 1인치는 2.54cm이므로 cm 값을 2.54로 나눈 뒤 300을 곱해 픽셀을 계산했습니다. 발급 기관의 온라인 신청 화면이 픽셀이나 용량을 따로 정했다면 그 값이 우선이니, 제출 직전에 안내를 확인하세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>4×6 인화 시트에는 사진이 몇 장 배치되나요?</summary>
+          <div class="faq-a"><p>4×6인치(약 10×15cm, 300dpi 1200×1800px) 용지에 규격에 맞춰 자동으로 배치합니다. 3.5×4.5cm(413×531px) 사진은 2열×3행으로 6장, 3×4cm(354×472px) 사진은 3열×3행으로 9장이 들어갑니다. 사진 사이에 간격과 여백을 두고 가운데 정렬하며, '자르기 가이드선'을 켜면 칼로 자를 위치를 점선으로 그려 저장합니다. 인화소에 파일을 맡길 때는 가이드선을 끄는 편이 깔끔합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>배경색을 바꾸거나 얼굴을 보정해 주나요?</summary>
+          <div class="faq-a"><p>아니요. 이 도구는 사진을 자르고 확대·회전해 규격 크기에 맞추는 도구이며, 배경을 지우거나 바꾸는 기능과 피부 보정 기능은 없습니다. 원본 사진의 배경이 그대로 들어가므로 흰색 등 규정 배경으로 찍은 사진을 준비해 주세요. 여권·운전면허·주민등록증은 배경색, 머리 길이 비율(정수리부터 턱까지 3.2~3.6cm), 안경·모자 착용 금지, 표정과 복장처럼 크기 외의 규정이 따로 있으니 촬영 단계에서 맞추고, 최종 접수 전에 발급 기관의 최신 규격을 확인하세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>정부 제출용 사진으로 바로 써도 되나요?</summary>
+          <div class="faq-a"><p>이 도구는 크기(픽셀)와 얼굴 위치를 맞추는 보조 도구이며, 접수·합격 가능 여부를 보증하지 않습니다. 공공기관 제출용 사진은 기관과 시점에 따라 세부 규정이 달라지고, 보정·합성 사진이나 6개월이 지난 사진은 반려될 수 있습니다. 가이드라인을 참고해 머리와 어깨 위치를 맞춘 뒤, 접수 전에 발급 기관의 공식 규격 안내를 한 번 더 확인해 주세요.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <div class="wrap"><div class="ad-slot" data-ad-slot="id-photo-bottom" aria-hidden="true"></div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+        <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./index.html">이미지 압축·변환</a>
+      <a href="./crop.html">이미지 자르기</a>
+      <a href="./watermark.html">워터마크</a>
+      <a href="./mask.html">개인정보 마스킹</a>
+      <a href="./id-photo.html">증명사진 규격</a>
+      <a href="./heic.html">HEIC 변환</a>
+      <a href="./favicon.html">파비콘</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2027 모두닷. 모든 도구는 무료로 제공됩니다.</span>
+    <span>최종 검토일 2027-01-02</span>
+    <span>문의 <a href="mailto:contact@modudot.com">contact@modudot.com</a></span>
+    <span>모든 이미지 처리는 이용자의 브라우저 안에서만 이뤄집니다.</span>
+  </div>
+</footer>
+
+<script src="./core.js?v=18" defer></script>
+<script src="./id-photo.js?v=18" defer></script>
+<script src="./pwa.js?v=18" defer></script>
+</body>
+</html>

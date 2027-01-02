@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>이미지 툴 — 사진 압축·EXIF 개인정보 삭제·JPG/PNG/WebP 변환 (서버 전송 없음) | 모두닷</title>
+<meta name="description" content="사진을 서버에 올리지 않고 브라우저 안에서만 압축·크기 조절·포맷 변환(JPG·PNG·WebP)하고 EXIF·GPS 위치정보 등 개인정보를 확인·완전 제거합니다. 여러 장 일괄 처리와 ZIP 다운로드까지 무료로.">
+<meta name="keywords" content="사진 EXIF 개인정보 삭제, 이미지 압축, 사진 압축, 이미지 용량 줄이기, 사진 리사이즈, WebP 변환, JPG 변환, PNG 변환, EXIF 제거, 위치정보 삭제, GPS 메타데이터 제거, 사진 개인정보, 모바일 사진 압축">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="naver-site-verification" content="3fde655ab728be276a52a45a4dd21c16990ecf7c" />
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://imagetool.modudot.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="이미지 툴 — 사진 압축·EXIF 개인정보 삭제·JPG/PNG/WebP 변환 (서버 전송 없음) | 모두닷">
+<meta property="og:description" content="사진을 서버에 올리지 않고 브라우저 안에서만 압축·크기 조절·포맷 변환(JPG·PNG·WebP)하고 EXIF·GPS 위치정보 등 개인정보를 확인·완전 제거합니다. 여러 장 일괄 처리와 ZIP 다운로드까지 무료로.">
+<meta property="og:url" content="https://imagetool.modudot.com/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="이미지 툴 — 사진 압축·EXIF 개인정보 삭제·JPG/PNG/WebP 변환 (서버 전송 없음) | 모두닷">
+<meta name="twitter:description" content="사진을 서버에 올리지 않고 브라우저 안에서만 압축·크기 조절·포맷 변환(JPG·PNG·WebP)하고 EXIF·GPS 위치정보 등 개인정보를 확인·완전 제거합니다. 여러 장 일괄 처리와 ZIP 다운로드까지 무료로.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=18">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://imagetool.modudot.com/#app",
+      "name": "이미지 툴 — 사진 압축·EXIF 개인정보 삭제·JPG/PNG/WebP 변환",
+      "url": "https://imagetool.modudot.com/",
+      "description": "사진을 서버에 올리지 않고 브라우저 안에서만 압축·리사이즈·포맷 변환하고 EXIF·GPS 위치정보 등 개인정보를 확인·제거하는 무료 도구",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "browserRequirements": "JavaScript, HTML Canvas",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+      "featureList": [
+        "이미지 압축 · 최대 크기 제한 리사이즈",
+        "목표 용량 압축 — 100KB · 200KB · 500KB · 1MB · 직접 입력 KB 이하로 자동 화질·해상도 조절",
+        "JPG · PNG · WebP 포맷 변환과 투명 배경색 선택",
+        "JPEG EXIF·GPS 위치정보 및 PNG 텍스트·eXIf 청크 확인",
+        "Canvas 재인코딩으로 EXIF·GPS·XMP·IPTC 메타데이터 완전 제거 후 재검사",
+        "여러 장 일괄 처리 · 개별 다운로드 · ZIP 일괄 다운로드"
+      ],
+      "isPartOf": { "@type": "WebSite", "@id": "https://modudot.com/#website", "name": "모두닷", "alternateName": ["modudot", "modudot.com"], "url": "https://modudot.com/" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://imagetool.modudot.com/#website",
+      "url": "https://imagetool.modudot.com/",
+      "name": "모두닷 이미지 툴",
+      "inLanguage": "ko-KR",
+      "publisher": { "@type": "Organization", "@id": "https://modudot.com/#organization", "name": "모두닷", "alternateName": ["modudot", "modudot.com"], "url": "https://modudot.com/" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://imagetool.modudot.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "사진이 서버로 전송되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 이 도구는 HTML Canvas와 JavaScript만으로 이용자의 브라우저 안에서 동작합니다. 사진 파일을 읽고, 압축·리사이즈·포맷 변환·EXIF 제거를 처리하고, 결과를 내보내는 모든 과정이 기기 안에서만 이뤄지며 사진이나 파일 내용이 서버로 전송되거나 저장되지 않습니다. 페이지에 표시되는 광고(Google AdSense)만 별도의 외부 스크립트를 사용합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "EXIF 위치정보를 제거하면 화질도 떨어지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 브라우저 도구는 메타데이터를 지우기 위해 Canvas로 사진을 다시 인코딩합니다. '위치정보·EXIF만 제거' 프리셋은 화질 100%, 원본 크기, 원본 포맷으로 다시 저장해 손실을 최소화하지만, JPG는 100% 품질로 다시 압축하는 과정에서 아주 미세한 재압축 차이가 생길 수 있고 재인코딩 시 파일 크기가 원본보다 커질 수 있습니다. PNG도 무손실이라 화질 손실은 없지만 파일 크기는 커질 수 있습니다. 원본 파일은 수정하지 않으므로 처리 결과의 용량을 확인하고, 처리 전 파일과 비교해 원하는 결과를 내려받으면 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떤 이미지 형식을 지원하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPG(JPEG), PNG, WebP, GIF, BMP, AVIF 입력을 지원하며 장당 최대 크기는 50MB입니다. GIF는 첫 번째 프레임을 기준으로 변환하고, SVG 벡터 이미지와 브라우저가 직접 열지 못하는 HEIC/HEIF(아이폰 사진)는 이 페이지에서 변환하지 않습니다. HEIC 사진은 HEIC → JPG·PNG·WebP 변환기에서 브라우저 안에서 바로 바꿀 수 있습니다. 브라우저가 WebP 인코딩을 지원하지 않으면 안내와 함께 PNG 또는 JPG로 자동 대체합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "WebP 변환은 어떤 장점이 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "WebP는 구글의 최신 이미지 포맷으로 같은 화질에서 JPG보다 파일 크기가 보통 25~35% 정도 작고 투명도도 지원합니다. 최신 Chrome, Edge, Firefox, Safari에서 화면에 표시할 수 있습니다. 다만 아주 오래된 프로그램이나 일부 문서 편집기에서는 열리지 않을 수 있으므로 폭넓은 호환성이 필요하면 JPG나 PNG를 선택하는 편이 안전합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "투명 PNG를 JPG로 바꾸면 배경이 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "JPG는 투명 영역을 저장하지 못하므로 투명한 부분이 배경색으로 채워집니다. 기본 배경색은 흰색(#ffffff)이며 설정에서 다른 색상을 고를 수 있습니다. 투명도를 그대로 유지하려면 PNG 또는 WebP를 선택하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "처리 후 정말 위치정보와 메타데이터가 사라졌는지 어떻게 확인하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "도구가 처리 전 파일에서 EXIF·GPS·XMP·IPTC와 PNG 텍스트·eXIf 청크를 직접 읽어 보여 주고, 처리 결과 파일을 다시 검사해 '✅ 위치·메타데이터 없음' 검증 결과를 표시합니다. GPS가 있던 사진은 처리 전에 '⚠️ 위치정보 포함' 배지와 위도·경도를 표시하므로, 처리 전후를 한 화면에서 비교할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "여러 장을 한 번에 처리할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 파일 선택이나 드래그 앤 드롭으로 여러 장을 한 번에 추가할 수 있습니다. 각 사진은 순서대로 처리되며 개별 다운로드와 ZIP 일괄 다운로드를 모두 지원합니다. ZIP 파일도 외부 라이브러리 없이 브라우저 안에서 무압축 방식으로 만들어지므로 파일이 서버로 전송되지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "인터넷이 끊긴 상태나 휴대폰에서도 사용할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "핵심 기능은 외부 라이브러리나 CDN 없이 순수 JavaScript로 구현되어 있어, 페이지가 이미 열려 있다면 인터넷 연결이 불안정해도 이미지 처리는 계속 동작합니다. 휴대폰 브라우저에서도 반응형 화면으로 사용할 수 있습니다. 페이지 첫 접속과 광고 표시에는 인터넷 연결이 필요합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/" aria-current="page">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-exif.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">이미지 편집기 홈</a>
+            <a href="./crop.html">이미지 자르기·회전</a>
+            <a href="./watermark.html">이미지 워터마크</a>
+            <a href="./mask.html">개인정보 마스킹</a>
+            <a href="./id-photo.html">증명사진 규격</a>
+            <a href="./heic.html">HEIC 변환</a>
+            <a href="./favicon.html">파비콘 생성기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-exif.html">사진 GPS 위치정보 지우기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">모두닷 이미지 툴</span>
+    <div class="trust-badge" role="note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 100% 기기 내부 처리 · 서버 전송 없음</div>
+    <h1>이미지 편집기</h1>
+    <p class="lead">용량은 줄이고, JPG·PNG·WebP로 바꾸고, 사진에 숨어 있는 EXIF·GPS 위치정보는 확인해서 완전히 지웁니다. 모든 처리는 이 브라우저 안에서만 이뤄집니다.</p>
+  </div>
+</section>
+
+<main id="main">
+    <nav class="wrap crosslink-wrap" aria-label="다른 이미지 도구">
+    <div class="crosslink-grid">
+      <a class="crosslink-banner" href="./crop.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v13a2 2 0 0 0 2 2h13"/><path d="M3 6h13a2 2 0 0 1 2 2v13"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">이미지 자르기·회전·반전</strong><strong class="crosslink-short">자르기</strong><span class="crosslink-desc"> 비율 프리셋으로 자르고 90° 회전 · 좌우/상하 반전</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./watermark.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M12 9v7"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">이미지 워터마크 넣기</strong><strong class="crosslink-short">워터마크</strong><span class="crosslink-desc"> 한글·영문 문구, 투명도·회전·위치 9곳과 바둑판 반복</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./mask.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.8" cy="13" r="3"/><circle cx="17.2" cy="13" r="3"/><path d="M9.8 12.5c1.3-.9 3.1-.9 4.4 0"/><path d="M3.8 12 5 8.5M20.2 12 19 8.5"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">개인정보 마스킹·모자이크기</strong><strong class="crosslink-short">마스킹</strong><span class="crosslink-desc"> 신분증·계약서·번호판을 드래그로 가리고 EXIF까지 제거</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./id-photo.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 16c.6-1.3 1.6-2 3-2s2.4.7 3 2"/><path d="M13.5 10h4.5M13.5 13.5h4.5"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">증명사진 규격 · 4×6 인화 시트</strong><strong class="crosslink-short">증명사진</strong><span class="crosslink-desc"> 여권·반명함·운전면허 크기로 맞추고 한 장에 모아 인쇄</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./heic.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17.5h2"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">아이폰 HEIC → JPG·PNG·WebP</strong><strong class="crosslink-short">HEIC 변환</strong><span class="crosslink-desc"> 브라우저 안에서 일괄 변환하고 바로 저장</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="crosslink-banner" href="./favicon.html">
+        <span class="crosslink-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span>
+        <span class="crosslink-text"><strong class="crosslink-full">파비콘 생성기 — 16~512px + ICO</strong><strong class="crosslink-short">파비콘</strong><span class="crosslink-desc"> 16·32·48·180·192·512px PNG와 favicon.ico, HTML 코드까지</span></span>
+        <span class="crosslink-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </nav>
+  <div class="wrap"><div class="ad-slot" data-ad-slot="index-top" aria-hidden="true"></div></div>
+
+  <section class="section tool-section" id="tool" aria-labelledby="tool-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="tool-title">이미지 압축 · 변환 · 위치정보 제거</h2>
+          <p>사진을 추가하면 설정에 따라 바로 다시 처리됩니다.</p>
+        </div>
+        <span class="local-chip">서버 전송 없음 · 오프라인 처리</span>
+      </div>
+
+      <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="이미지 파일 추가 — 클릭하거나 파일을 끌어다 놓으세요">
+        <div class="dropzone-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M5 20h14"/></svg></div>
+        <strong>이미지를 여기로 끌어다 놓거나 클릭해서 선택하세요</strong>
+        <span>여러 장 한 번에 추가 · JPG · PNG · WebP · GIF · BMP · AVIF · 장당 최대 50MB</span>
+        <button type="button" class="btn primary" id="pick-btn">파일 선택</button>
+        <span class="dropzone-note">사진 파일은 기기 밖으로 나가지 않습니다. 아이폰 HEIC 사진은 <a href="./heic.html">HEIC 변환기</a>에서 JPG로 바꿔 주세요.</span>
+        <input type="file" id="file-input" accept=".jpg,.jpeg,.jfif,.png,.webp,.gif,.bmp,.avif,image/jpeg,image/png,image/webp,image/gif,image/bmp,image/avif" multiple hidden>
+      </div>
+
+      <div id="alert" class="alert" role="alert" hidden></div>
+      <div id="webp-warning" class="alert warn" role="status" hidden>
+        이 브라우저는 WebP 인코딩을 지원하지 않아 WebP 대신 PNG 또는 JPG로 자동 저장합니다.
+      </div>
+
+      <div class="workspace img-workspace">
+        <aside class="panel settings-panel" aria-labelledby="settings-title">
+          <div class="settings-head">
+            <h2 id="settings-title">처리 설정</h2>
+            <p class="local-note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 모든 처리는 이 브라우저 안에서만 실행됩니다. 사진과 메타데이터는 서버로 전송되거나 저장되지 않습니다.</p>
+          </div>
+
+          <div class="preset-block">
+            <span class="field-label">빠른 프리셋</span>
+            <div class="preset-grid">
+              <button type="button" class="preset-btn" data-preset="strip">
+                <strong>위치정보·EXIF만 제거</strong>
+                <small>원본 유지 · 화질 100% · 재인코딩으로 용량이 커질 수 있음</small>
+              </button>
+              <button type="button" class="preset-btn" data-preset="web">
+                <strong>웹 업로드용 압축</strong>
+                <small>JPG · 80% · 1920px</small>
+              </button>
+              <button type="button" class="preset-btn" data-preset="webp">
+                <strong>WebP 변환</strong>
+                <small>WebP · 82% · 원본 크기</small>
+              </button>
+            </div>
+          </div>
+
+          <div class="core-grid">
+            <div class="field-group" id="format-group">
+              <label for="format">출력 포맷</label>
+              <select id="format">
+                <option value="original" selected>원본 유지</option>
+                <option value="jpg">JPG</option>
+                <option value="png">PNG</option>
+                <option value="webp">WebP</option>
+              </select>
+              <p class="field-hint" id="format-hint">JPG·PNG·WebP는 그대로, GIF·BMP는 PNG로 저장</p>
+            </div>
+
+            <div class="field-group" id="quality-group">
+              <div class="field-top">
+                <label for="quality">화질</label>
+                <output id="quality-value" for="quality">82%</output>
+              </div>
+              <input type="range" id="quality" min="10" max="100" step="1" value="82">
+              <p class="field-hint" id="quality-hint">JPG·WebP에 적용 · PNG는 무손실 저장</p>
+            </div>
+
+            <div class="field-group" id="size-group">
+              <label for="max-size">최대 크기 제한 (긴 변 기준)</label>
+              <select id="max-size">
+                <option value="original" selected>원본 유지</option>
+                <option value="1920">최대 1920px</option>
+                <option value="1280">최대 1280px</option>
+                <option value="800">최대 800px</option>
+                <option value="custom">직접 입력</option>
+              </select>
+              <div class="custom-size-row" id="custom-size-row" hidden>
+                <label class="sr-only" for="custom-size">직접 입력 최대 크기(px)</label>
+                <input type="number" id="custom-size" min="16" max="10000" step="1" value="1600" inputmode="numeric">
+                <span>px</span>
+              </div>
+              <p class="field-hint" id="custom-size-error" hidden>16~10,000 사이의 숫자를 입력해 주세요.</p>
+              <p class="field-hint">비율을 유지하며 긴 변 기준으로 줄입니다</p>
+            </div>
+
+            <div class="field-group color-row" id="bg-row" hidden>
+              <label for="bg-color">JPG 변환 시 투명 영역 배경색</label>
+              <div class="color-inputs">
+                <input type="color" id="bg-color" value="#ffffff" aria-label="배경색 선택">
+                <span id="bg-hex" class="color-hex">#ffffff</span>
+                <button type="button" class="btn tiny" id="bg-reset">흰색</button>
+              </div>
+              <p class="field-hint">투명 PNG처럼 알파 채널이 있는 이미지를 JPG로 저장할 때 채워지는 색입니다.</p>
+            </div>
+          </div>
+
+          <details class="adv-settings">
+            <summary>
+              <span class="adv-title">고급 설정</span>
+              <span class="adv-sub">목표 용량 압축 (최대 용량)</span>
+              <span class="adv-state" id="adv-state" hidden></span>
+            </summary>
+            <div class="adv-body">
+              <div class="field-group" id="target-group">
+                <label for="target-size">목표 용량 압축 (최대 용량)</label>
+                <select id="target-size">
+                  <option value="none" selected>제한 없음 (화질 슬라이더 사용)</option>
+                  <option value="100">100KB 이하</option>
+                  <option value="200">200KB 이하</option>
+                  <option value="500">500KB 이하</option>
+                  <option value="1024">1MB 이하</option>
+                  <option value="custom">직접 입력 (KB)</option>
+                </select>
+                <div class="custom-size-row" id="custom-target-row" hidden>
+                  <label class="sr-only" for="custom-target">직접 입력 목표 용량(KB)</label>
+                  <input type="number" id="custom-target" min="1" max="20480" step="1" value="300" inputmode="numeric">
+                  <span>KB 이하</span>
+                </div>
+                <p class="field-hint is-error" id="custom-target-error" hidden>목표 용량은 1~20,480KB 사이의 정수로 입력해 주세요.</p>
+                <p class="field-hint" id="target-hint">고르면 화질을 이진 탐색으로 자동 조절하고, 그래도 넘으면 해상도를 단계적으로 낮춰 목표 이하로 맞춥니다. 목표를 고르면 출력 포맷은 JPG·WebP 중에서 고릅니다(EXIF·GPS는 함께 제거).</p>
+              </div>
+            </div>
+          </details>
+        </aside>
+
+        <section class="panel results-panel" aria-labelledby="results-title">
+          <div class="results-head">
+            <div>
+              <h2 id="results-title">처리할 이미지</h2>
+              <p id="summary" class="summary-text" aria-live="polite">아직 추가된 이미지가 없습니다.</p>
+            </div>
+            <div class="results-actions">
+              <button type="button" class="btn primary" id="zip-btn" disabled>⬇ ZIP 일괄 다운로드</button>
+              <button type="button" class="btn ghost" id="clear-btn" disabled>전체 삭제</button>
+            </div>
+          </div>
+          <p id="progress" class="progress" role="status" aria-live="polite" hidden></p>
+          <div id="empty-state" class="empty-state">
+            <div class="empty-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m4.5 17 4.5-4.5 3.5 3.5 2.5-2.5 4.5 4.5"/></svg></div>
+            <strong>아직 추가한 사진이 없습니다</strong>
+            <p>위 영역에 사진을 끌어다 놓거나 <strong>파일 선택</strong>을 눌러 주세요. 추가하는 즉시 메타데이터를 검사하고 현재 설정대로 처리합니다.</p>
+          </div>
+          <ul id="file-list" class="file-list" aria-live="polite"></ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="ad-slot" data-ad-slot="index-after-result" aria-hidden="true"></div></div>
+
+  <section class="section content-section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guide-title">사용 가이드</h2>
+        <p>사진을 안전하게 줄이고 공유하기 전에 확인할 것들</p>
+      </div>
+      <p class="guide-intro">스마트폰으로 찍은 사진에는 보기에는 보이지 않는 <strong>EXIF 메타데이터</strong>가 함께 저장됩니다. 촬영한 기기 제조사와 모델, 촬영 시각, 사진의 방향, 심지어 촬영지의 <strong>GPS 위도·경도</strong>까지 들어 있습니다. 카카오톡이나 SNS에 올리면 많은 서비스가 일부 정보를 지우지만, 이메일 첨부·클라우드·포럼·중고 거래·구인 게시판처럼 원본 파일을 그대로 올리는 곳에서는 위치정보가 그대로 남을 수 있습니다. 이 도구는 사진을 서버로 보내지 않고 브라우저 안에서 압축·변환·메타데이터 제거를 모두 끝내므로, 민감한 사진일수록 안심하고 쓸 수 있습니다.</p>
+
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">1</span>이미지 압축 · 크기 조절</h3>
+          <p>화질 슬라이더를 움직이면 10%에서 100% 사이에서 JPG·WebP의 압축률을 조절합니다. 기본값은 82%로, 화면에서 보기에 큰 차이가 없으면서 용량을 크게 줄이는 편입니다. 최대 크기는 <strong>긴 변 기준</strong>으로 1920px·1280px·800px 중 고르거나 직접 입력할 수 있으며, 가로와 세로 비율은 그대로 유지됩니다. 예를 들어 4000×3000 사진을 1280px로 제한하면 1280×960으로 줄어듭니다. 처리 전후의 해상도, 용량, 절감률은 목록에서 실시간으로 다시 계산됩니다.</p>
+        </article>
+
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">2</span>포맷 변환 — JPG · PNG · WebP</h3>
+          <p>출력 포맷을 원본 유지, JPG, PNG, WebP 중에서 고를 수 있습니다. 투명한 PNG를 JPG로 바꾸면 알파 채널이 사라지므로 설정한 배경색(기본 흰색 <code>#ffffff</code>)으로 투명 영역을 채운 뒤 저장합니다. WebP는 같은 화질에서 JPG보다 파일이 작고 투명도도 지원하지만, 오래된 편집 프로그램에서는 열리지 않을 수 있습니다. 브라우저가 WebP 인코딩을 지원하지 않는 환경에서는 안내를 띄우고 PNG 또는 JPG로 자동 저장합니다. GIF는 첫 번째 프레임만 변환합니다.</p>
+        </article>
+
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">3</span>EXIF · GPS 위치정보 확인과 완전 제거</h3>
+          <p>사진을 추가하면 브라우저가 파일 바이트를 직접 읽어 JPEG의 APP1 EXIF, XMP, IPTC, ICC 프로파일과 PNG의 <code>tEXt</code>·<code>iTXt</code>·<code>eXIf</code> 청크를 검사합니다. 카메라 제조사·모델, 촬영 일시, 방향(Orientation), GPS 위도·경도를 도(度)·분(分)·초(秒)에서 십진수로 바꿔 보여 주고, 위치정보가 있으면 <strong>⚠️ 위치정보 포함</strong> 배지를 강조합니다. 처리할 때는 Canvas에 다시 그려 저장하므로 EXIF·GPS·XMP·IPTC와 텍스트 청크가 모두 빠지고, 저장한 결과 파일을 한 번 더 검사해 <strong>✅ 위치·메타데이터 없음</strong>을 확인합니다. 회전 정보가 있는 사진은 최신 브라우저가 방향을 바로잡아 그리므로 결과물이 눕지 않습니다.</p>
+        </article>
+
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">4</span>여러 장 일괄 처리 · ZIP 다운로드</h3>
+          <p>파일 선택 창에서 여러 장을 고르거나 탐색기에서 한꺼번에 끌어다 놓으면 목록에 차례로 추가됩니다. 이미지 MIME과 확장자를 검사하고 50MB를 넘는 파일은 처리하지 않고 안내합니다. 설정을 바꾸면 목록 전체가 새 설정으로 다시 처리되며, 원하는 사진만 개별 다운로드하거나 완료된 사진을 모두 묶어 ZIP으로 받을 수 있습니다. ZIP은 외부 CDN이나 서버 없이 브라우저 안에서 무압축(STORE) 방식으로 만들어집니다.</p>
+        </article>
+      </div>
+
+      <div class="callout">
+        <h3>공유 전에 위치정보를 꼭 확인하세요</h3>
+        <p>집·직장·학교에서 찍은 사진이나 중고 거래 물품 사진에는 촬영 위치가 그대로 남아 있을 수 있습니다. 중고 거래, 구인·구직, 익명 게시판, 이메일 첨부처럼 원본 파일을 올리는 곳에는 <strong>위치정보·EXIF만 제거</strong> 프리셋을 한 번 눌러 메타데이터를 지운 파일을 올리는 습관이 안전합니다. 원본 파일은 덮어쓰지 않으므로 필요하면 언제든 원본을 다시 추가해 다른 설정으로 처리할 수 있습니다.</p>
+      </div>
+
+      <div class="callout">
+        <h3>더 읽어 보기 — 사진 위치정보(GPS) 지우는 법</h3>
+        <p>위치정보가 남는 경로(카톡 원본 전송·이메일·중고거래)와 아이폰·안드로이드 카메라 설정, 이 도구로 한 번에 지우는 절차를 <a href="./guide-exif.html">사진 위치정보(GPS) 지우는 가이드</a>로 자세히 정리했습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <p>개인정보 보호와 화질, 지원 형식에 대해 많이 묻는 것들</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>사진이 서버로 전송되나요?</summary>
+          <div class="faq-a"><p>아니요. 이 도구는 HTML Canvas와 JavaScript만으로 이용자의 브라우저 안에서 동작합니다. 사진 파일을 읽고, 압축·리사이즈·포맷 변환·EXIF 제거를 처리하고, 결과를 내보내는 모든 과정이 기기 안에서만 이뤄지며 사진이나 파일 내용이 서버로 전송되거나 저장되지 않습니다. 페이지에 표시되는 광고(Google AdSense)만 별도의 외부 스크립트를 사용합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>EXIF 위치정보를 제거하면 화질도 떨어지나요?</summary>
+          <div class="faq-a"><p>이 브라우저 도구는 메타데이터를 지우기 위해 Canvas로 사진을 다시 인코딩합니다. '위치정보·EXIF만 제거' 프리셋은 화질 100%, 원본 크기, 원본 포맷으로 다시 저장해 손실을 최소화하지만, JPG는 100% 품질로 다시 압축하는 과정에서 아주 미세한 재압축 차이가 생길 수 있고 재인코딩 시 파일 크기가 원본보다 커질 수 있습니다. PNG도 무손실이라 화질 손실은 없지만 파일 크기는 커질 수 있습니다. 원본 파일은 수정하지 않으므로 처리 결과의 용량을 확인하고, 처리 전 파일과 비교해 원하는 결과를 내려받으면 됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>어떤 이미지 형식을 지원하나요?</summary>
+          <div class="faq-a"><p>JPG(JPEG), PNG, WebP, GIF, BMP, AVIF 입력을 지원하며 장당 최대 크기는 50MB입니다. GIF는 첫 번째 프레임을 기준으로 변환하고, SVG 벡터 이미지와 브라우저가 직접 열지 못하는 HEIC/HEIF(아이폰 사진)는 이 페이지에서 변환하지 않습니다. HEIC 사진은 <a href="./heic.html">HEIC → JPG·PNG·WebP 변환기에서</a> 브라우저 안에서 바로 바꿀 수 있습니다. 브라우저가 WebP 인코딩을 지원하지 않으면 안내와 함께 PNG 또는 JPG로 자동 대체합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>WebP 변환은 어떤 장점이 있나요?</summary>
+          <div class="faq-a"><p>WebP는 구글의 최신 이미지 포맷으로 같은 화질에서 JPG보다 파일 크기가 보통 25~35% 정도 작고 투명도도 지원합니다. 최신 Chrome, Edge, Firefox, Safari에서 화면에 표시할 수 있습니다. 다만 아주 오래된 프로그램이나 일부 문서 편집기에서는 열리지 않을 수 있으므로 폭넓은 호환성이 필요하면 JPG나 PNG를 선택하는 편이 안전합니다.</p></div>
+        </details>
+        <details class="faq-more">
+          <summary>질문 더 보기 (4개)</summary>
+          <div class="faq-more-list">
+            <details class="faq-item">
+              <summary>투명 PNG를 JPG로 바꾸면 배경이 어떻게 되나요?</summary>
+              <div class="faq-a"><p>JPG는 투명 영역을 저장하지 못하므로 투명한 부분이 배경색으로 채워집니다. 기본 배경색은 흰색(#ffffff)이며 설정에서 다른 색상을 고를 수 있습니다. 투명도를 그대로 유지하려면 PNG 또는 WebP를 선택하세요.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>처리 후 정말 위치정보와 메타데이터가 사라졌는지 어떻게 확인하나요?</summary>
+              <div class="faq-a"><p>도구가 처리 전 파일에서 EXIF·GPS·XMP·IPTC와 PNG 텍스트·eXIf 청크를 직접 읽어 보여 주고, 처리 결과 파일을 다시 검사해 '✅ 위치·메타데이터 없음' 검증 결과를 표시합니다. GPS가 있던 사진은 처리 전에 '⚠️ 위치정보 포함' 배지와 위도·경도를 표시하므로, 처리 전후를 한 화면에서 비교할 수 있습니다.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>여러 장을 한 번에 처리할 수 있나요?</summary>
+              <div class="faq-a"><p>네. 파일 선택이나 드래그 앤 드롭으로 여러 장을 한 번에 추가할 수 있습니다. 각 사진은 순서대로 처리되며 개별 다운로드와 ZIP 일괄 다운로드를 모두 지원합니다. ZIP 파일도 외부 라이브러리 없이 브라우저 안에서 무압축 방식으로 만들어지므로 파일이 서버로 전송되지 않습니다.</p></div>
+            </details>
+            <details class="faq-item">
+              <summary>인터넷이 끊긴 상태나 휴대폰에서도 사용할 수 있나요?</summary>
+              <div class="faq-a"><p>핵심 기능은 외부 라이브러리나 CDN 없이 순수 JavaScript로 구현되어 있어, 페이지가 이미 열려 있다면 인터넷 연결이 불안정해도 이미지 처리는 계속 동작합니다. 휴대폰 브라우저에서도 반응형 화면으로 사용할 수 있습니다. 페이지 첫 접속과 광고 표시에는 인터넷 연결이 필요합니다.</p></div>
+            </details>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  <div class="wrap"><div class="ad-slot" data-ad-slot="index-bottom" aria-hidden="true"></div></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+        <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./index.html">이미지 압축·변환</a>
+      <a href="./crop.html">이미지 자르기</a>
+      <a href="./watermark.html">워터마크</a>
+      <a href="./mask.html">개인정보 마스킹</a>
+      <a href="./id-photo.html">증명사진 규격</a>
+      <a href="./heic.html">HEIC 변환</a>
+      <a href="./favicon.html">파비콘</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2027 모두닷. 모든 도구는 무료로 제공됩니다.</span>
+    <span>최종 검토일 2027-01-02</span>
+    <span>문의 <a href="mailto:contact@modudot.com">contact@modudot.com</a></span>
+    <span>모든 이미지 처리는 이용자의 브라우저 안에서만 이뤄집니다.</span>
+  </div>
+</footer>
+
+<script src="./core.js?v=18" defer></script>
+<script src="./app.js?v=18" defer></script>
+<script src="./pwa.js?v=18" defer></script>
+</body>
+</html>
